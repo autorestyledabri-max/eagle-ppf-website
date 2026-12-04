@@ -35,22 +35,22 @@ const DATA = {
   /* ---- data/navigation.ts ---------------------------------------------- */
   navigation: {
     primary: [
-      { label: "Home",        href: "#/" },
-      { label: "About",       href: "#/about" },
-      { label: "PPF Films",   href: "#/products" },
-      { label: "Precut",      href: "#/precut" },
-      { label: "Ceramic",     href: "#/ceramic" },
-      { label: "Distributor", href: "#/distributor" },
-      { label: "Contact",     href: "#/contact" }
+      { label: "Home",        href: "/" },
+      { label: "About",       href: "/about" },
+      { label: "PPF Films",   href: "/products" },
+      { label: "Precut",      href: "/precut" },
+      { label: "Ceramic",     href: "/ceramic" },
+      { label: "Distributor", href: "/distributor" },
+      { label: "Contact",     href: "/contact" }
     ],
     footer: [
-      { label: "Home", href: "#/" },
-      { label: "About & founder", href: "#/about" },
-      { label: "PPF series", href: "#/products" },
-      { label: "Precut PPF", href: "#/precut" },
-      { label: "Ceramic & graphene coating", href: "#/ceramic" },
-      { label: "Become a distributor", href: "#/distributor" },
-      { label: "Contact us", href: "#/contact" }
+      { label: "Home", href: "/" },
+      { label: "About & founder", href: "/about" },
+      { label: "PPF series", href: "/products" },
+      { label: "Precut PPF", href: "/precut" },
+      { label: "Ceramic & graphene coating", href: "/ceramic" },
+      { label: "Become a distributor", href: "/distributor" },
+      { label: "Contact us", href: "/contact" }
     ]
   },
 
@@ -523,3 +523,15 @@ const ASSETS = {
   // CTA band ("Tell us about the car") ka background: assets/img/cta-band-bg.jpg (style.css me)
 };
 
+/* Clean URLs: make asset paths root-relative so they work on /products/crystal etc. */
+(function abs(o){
+  for(const k in o){
+    const v = o[k];
+    if(typeof v === "string"){
+      if(v.startsWith("assets/") || v === "contact.php") o[k] = "/" + v;
+    } else if(v && typeof v === "object") abs(v);
+  }
+})(DATA);
+(function(o){
+  for(const k in o) if(typeof o[k] === "string" && o[k].startsWith("assets/")) o[k] = "/" + o[k];
+})(ASSETS);

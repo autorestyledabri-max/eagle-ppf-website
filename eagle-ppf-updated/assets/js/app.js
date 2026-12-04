@@ -72,9 +72,9 @@ function productCard(p){
     '</button>'+
     '<div class="card__body">'+
       '<span class="card__cat">'+esc(p.series)+'</span>'+
-      '<h3 class="h3"><a href="#/products/'+esc(p.slug)+'">'+esc(p.name)+'</a></h3>'+
+      '<h3 class="h3"><a href="/products/'+esc(p.slug)+'">'+esc(p.name)+'</a></h3>'+
       '<p>'+txt(p.shortDescription)+'</p>'+
-      '<div class="card__foot"><a class="link-arrow" href="#/products/'+esc(p.slug)+'">'+DATA.cta.detail+ICONS.arrow+'</a></div>'+
+      '<div class="card__foot"><a class="link-arrow" href="/products/'+esc(p.slug)+'">'+DATA.cta.detail+ICONS.arrow+'</a></div>'+
     '</div></article>';
 }
 
@@ -155,8 +155,8 @@ function ctaBand(title, text, primary, secondary){
     '<h2 class="h2" style="max-width:20ch">'+title+'</h2>'+
     '<p class="lead">'+text+'</p>'+
     '<div class="btn-row">'+
-      '<a class="btn btn--red" href="#/contact">'+DATA.cta.quote+'</a>'+
-      (secondary?'<a class="btn btn--ghost" href="#/products">'+DATA.cta.products+'</a>':'')+
+      '<a class="btn btn--red" href="/contact">'+DATA.cta.quote+'</a>'+
+      (secondary?'<a class="btn btn--ghost" href="/products">'+DATA.cta.products+'</a>':'')+
     '</div></div></section>';
 }
 
@@ -186,8 +186,8 @@ function viewHome(){
         <span class="build-chip">Since 2015 <b>·</b> Pan India <b>·</b> 11+ years</span>
         <p class="hero__quote">${txt(c.heroLead)}</p>
         <div class="btn-row">
-          <a class="btn btn--primary" href="#/products">${DATA.cta.products}</a>
-          <a class="btn btn--ghost" href="#/contact">${DATA.cta.quote}</a>
+          <a class="btn btn--primary" href="/products">${DATA.cta.products}</a>
+          <a class="btn btn--ghost" href="/contact">${DATA.cta.quote}</a>
         </div>
       </div>
     </div>
@@ -204,7 +204,7 @@ function viewHome(){
         <p class="meta">Who we are</p>
         <h2 class="h2" style="margin-top:14px">About Eagle PPF</h2>
         <p class="lead" style="margin-top:18px">${txt(c.intro)}</p>
-        <div style="margin-top:30px"><a class="link-arrow" href="#/about">${DATA.cta.about}${ICONS.arrow}</a></div>
+        <div style="margin-top:30px"><a class="link-arrow" href="/about">${DATA.cta.about}${ICONS.arrow}</a></div>
       </div>
       <div>${media(ASSETS.about,"Eagle PPF studio — paint protection film being installed in front of the Eagle PPF range",null,"1/1")}</div>
     </div>
@@ -242,7 +242,7 @@ function viewHome(){
           <h2 class="h2">Product range</h2>
           <p class="lead" style="margin-top:14px">Five grades, from essential coverage to a lifetime warranty.</p>
         </div>
-        <a class="link-arrow" href="#/products">All products${ICONS.arrow}</a>
+        <a class="link-arrow" href="/products">All products${ICONS.arrow}</a>
       </div>
       <div class="grid-3">${DATA.products.slice(0,3).map(productCard).join("")}</div>
       <div class="grid-3" style="margin-top:22px">${DATA.products.slice(3).map(productCard).join("")}</div>
@@ -256,7 +256,7 @@ function viewHome(){
       <div class="feat-grid" style="--acc:var(--red)">
         ${DATA.tpu.points.map(x=>`<div class="feat">${ICONS.tick}<span>${esc(x.title)}</span></div>`).join("")}
       </div>
-      <div style="margin-top:30px"><a class="link-arrow" href="#/about">The technology${ICONS.arrow}</a></div>
+      <div style="margin-top:30px"><a class="link-arrow" href="/about">The technology${ICONS.arrow}</a></div>
     </div>
   </section>
 
@@ -269,7 +269,7 @@ function viewHome(){
           <span class="card__cat">Precut PPF</span>
           <h3 class="h3">${esc(DATA.precut.tagline)}</h3>
           <p>Model-specific patterns for the exterior and the interior — cut before the film ever reaches the car.</p>
-          <div class="card__foot"><a class="link-arrow" href="#/precut">Precut PPF${ICONS.arrow}</a></div>
+          <div class="card__foot"><a class="link-arrow" href="/precut">Precut PPF${ICONS.arrow}</a></div>
         </div>
       </article>
       <article class="card tilt" style="--acc:#8FB9D8">
@@ -279,7 +279,7 @@ function viewHome(){
           <span class="card__cat">Ceramic coating</span>
           <h3 class="h3">${esc(DATA.ceramic.tagline)}</h3>
           <p>A hydrophobic, high-gloss layer over the paint — the Eagle Shield on top of everything else.</p>
-          <div class="card__foot"><a class="link-arrow" href="#/ceramic">Ceramic coating${ICONS.arrow}</a></div>
+          <div class="card__foot"><a class="link-arrow" href="/ceramic">Ceramic coating${ICONS.arrow}</a></div>
         </div>
       </article>
       <!-- Graphene ka apna box — click karne par Ceramic page ka Graphene hissa khulta hai -->
@@ -290,7 +290,7 @@ function viewHome(){
           <span class="card__cat">Graphene coating</span>
           <h3 class="h3">${esc(DATA.graphene.tagline)}.</h3>
           <p>Superior hardness, heat dissipation and anti-static protection — the next step beyond ceramic.</p>
-          <div class="card__foot"><a class="link-arrow" href="#/ceramic?section=graphene">Graphene coating${ICONS.arrow}</a></div>
+          <div class="card__foot"><a class="link-arrow" href="/ceramic?section=graphene">Graphene coating${ICONS.arrow}</a></div>
         </div>
       </article>
     </div>
@@ -303,7 +303,7 @@ function viewHome(){
         <h2 class="h2" style="margin-top:14px">Not sure which series?</h2>
         <p class="lead" style="margin-top:16px">Answer three questions and we will point you at the grade that fits how you actually use the car — Crystal through to Platinum, precut, or a ceramic or graphene coating on top.</p>
         <p class="note" style="margin-top:18px">This is a guided recommendation tool built on our own product range, not a live AI assistant. For anything specific, our team is on WhatsApp.</p>
-        <div class="btn-row" style="margin-top:26px"><a class="btn btn--ghost" href="#/products">See all five series</a></div>
+        <div class="btn-row" style="margin-top:26px"><a class="btn btn--ghost" href="/products">See all five series</a></div>
       </div>
       <div>${assistHtml()}</div>
     </div>
@@ -465,7 +465,7 @@ function viewProducts(){
   <section class="section">
     <div class="wrap">
       <nav class="tier-row" aria-label="Jump to a series">
-        ${DATA.products.map(p=>`<a href="#/products/${esc(p.slug)}" style="border-color:${esc(p.accent)}40">${esc(p.name)} · ${p.micron}µ</a>`).join("")}
+        ${DATA.products.map(p=>`<a href="/products/${esc(p.slug)}" style="border-color:${esc(p.accent)}40">${esc(p.name)} · ${p.micron}µ</a>`).join("")}
       </nav>
       ${stageTabsHtml()}
       <div id="seriesStage"></div>
@@ -499,7 +499,7 @@ function viewProducts(){
                 return v ? esc(v) : '<span style="color:var(--faint)">On request</span>';
               };
               return `<tr>
-                <td><a href="#/products/${esc(p.slug)}" style="color:${esc(p.accent)}">${esc(p.name)}</a></td>
+                <td><a href="/products/${esc(p.slug)}" style="color:${esc(p.accent)}">${esc(p.name)}</a></td>
                 <td>${spec("Thickness")}</td>
                 <td>${spec("Film")}</td>
                 <td>${spec("Warranty")}</td>
@@ -523,7 +523,7 @@ function viewProduct(slug){
   return `
   <section class="series-hero section section--tight" style="--acc:${esc(p.accent)}">
     <div class="wrap">
-      <p class="meta" style="margin-bottom:26px"><a href="#/products" style="color:var(--faint)">PPF films</a> / ${esc(p.name)}</p>
+      <p class="meta" style="margin-bottom:26px"><a href="/products" style="color:var(--faint)">PPF films</a> / ${esc(p.name)}</p>
       <div class="pd__top">
         <div class="series-shot parallax" data-speed="0.04">
           <img src="${esc(p.image)}" alt="Eagle PPF ${esc(p.name)} Series ${p.micron} micron paint protection film" />
@@ -535,8 +535,8 @@ function viewProduct(slug){
           <p class="lead">${txt(p.description)}</p>
           <p style="margin-top:18px;font-family:var(--font-display);letter-spacing:.22em;text-transform:uppercase;color:${esc(p.accent)}">${esc(p.tagline)}</p>
           <div class="btn-row" style="margin-top:32px">
-            <a class="btn btn--red" href="#/contact?product=${esc(p.slug)}">${DATA.cta.enquire}</a>
-            <a class="btn btn--ghost" href="#/products">All series</a>
+            <a class="btn btn--red" href="/contact?product=${esc(p.slug)}">${DATA.cta.enquire}</a>
+            <a class="btn btn--ghost" href="/products">All series</a>
           </div>
         </div>
       </div>
@@ -663,7 +663,7 @@ function viewCeramic(){
       <p style="margin-top:18px;font-family:var(--font-display);font-size:clamp(1.1rem,2vw,1.5rem);letter-spacing:.16em;text-transform:uppercase;color:var(--red)">${esc(c.tagline)}</p>
       <p class="lead" style="margin-top:24px">${esc(c.intro)}</p>
       <div class="chips" style="margin-top:30px">${c.protects.map(x=>`<span class="chip">${esc(x)}</span>`).join("")}</div>
-      <div style="margin-top:26px"><a class="link-arrow" href="#/ceramic?section=graphene">Also available: Graphene coating${ICONS.arrow}</a></div>
+      <div style="margin-top:26px"><a class="link-arrow" href="/ceramic?section=graphene">Also available: Graphene coating${ICONS.arrow}</a></div>
     </div>
   </section>
 
@@ -690,7 +690,7 @@ function viewCeramic(){
         <p class="meta">How it sits</p>
         <h2 class="h2" style="margin-top:14px">Environment, shield, paint</h2>
         <p class="body-copy" style="margin-top:18px">The coating is not paint and it is not a wax. It is a bonded layer that sits between the world and your finish, so contamination meets the shield first.</p>
-        <div class="btn-row" style="margin-top:28px"><a class="btn btn--red" href="#/contact">${DATA.cta.quote}</a></div>
+        <div class="btn-row" style="margin-top:28px"><a class="btn btn--red" href="/contact">${DATA.cta.quote}</a></div>
       </div>
       <div class="layers">
         ${DATA.ceramicLayers.map(l=>`<div class="layer ${esc(l.cls)}"><b>${esc(l.tag)}</b><h4 class="h4">${esc(l.title)}</h4><p>${esc(l.text)}</p></div>`).join("")}
@@ -755,7 +755,7 @@ function grapheneSection(){
         <div style="margin-top:22px;padding:24px;border:1px solid var(--line);border-left:2px solid var(--red);background:var(--panel);display:grid;gap:14px">
           ${g.why.map(x=>`<p class="body-copy" style="color:var(--white)">${esc(x)}</p>`).join("")}
         </div>
-        <div class="btn-row" style="margin-top:28px"><a class="btn btn--red" href="#/contact">${DATA.cta.quote}</a></div>
+        <div class="btn-row" style="margin-top:28px"><a class="btn btn--red" href="/contact">${DATA.cta.quote}</a></div>
       </div>
     </div>
   </section>
@@ -803,7 +803,7 @@ function viewDistributor(){
       <p class="lead" style="margin-top:24px">${txt(d.lead)}</p>
       <div class="btn-row" style="margin-top:32px">
         <button class="btn btn--primary" type="button" onclick="document.getElementById('distributor-form').scrollIntoView({behavior:'smooth'})">${DATA.cta.distributor}</button>
-        <a class="btn btn--ghost" href="#/products">${DATA.cta.products}</a>
+        <a class="btn btn--ghost" href="/products">${DATA.cta.products}</a>
       </div>
     </div>
   </section>
@@ -868,7 +868,7 @@ function viewProduct(slug){
   return `
   <section class="section section--tight">
     <div class="wrap">
-      <p class="meta" style="margin-bottom:26px"><a href="#/products" style="color:var(--faint)">Products</a> / ${label(p.name)}</p>
+      <p class="meta" style="margin-bottom:26px"><a href="/products" style="color:var(--faint)">Products</a> / ${label(p.name)}</p>
       <div class="pd__top">
         <div>
           ${media(p.image,"Product image — "+p.name, p.status==="coming-soon"?"Coming soon":null,"4/3")}
@@ -881,8 +881,8 @@ function viewProduct(slug){
           <h1 class="h1" style="font-size:clamp(2.1rem,4.4vw,3.2rem);margin:14px 0 20px">${label(p.name)}</h1>
           <p class="lead">${txt(p.description)}</p>
           <div class="btn-row" style="margin-top:32px">
-            <a class="btn btn--primary" href="#/contact?product=${esc(p.slug)}">${DATA.cta.enquire}</a>
-            <a class="btn btn--ghost" href="#/products">All films</a>
+            <a class="btn btn--primary" href="/contact?product=${esc(p.slug)}">${DATA.cta.enquire}</a>
+            <a class="btn btn--ghost" href="/products">All films</a>
           </div>
           <p class="note" style="margin-top:22px">Availability: ${p.status==="coming-soon"?"coming soon":"available now"}.</p>
         </div>
@@ -1075,8 +1075,8 @@ function view404(){
     <h1 class="h1" style="margin:18px 0 20px;max-width:14ch">That page does not exist.</h1>
     <p class="lead">The link may be out of date. Start from the range or send us an enquiry.</p>
     <div class="btn-row" style="margin-top:30px">
-      <a class="btn btn--primary" href="#/products">${DATA.cta.products}</a>
-      <a class="btn btn--ghost" href="#/">Back to home</a>
+      <a class="btn btn--primary" href="/products">${DATA.cta.products}</a>
+      <a class="btn btn--ghost" href="/">Back to home</a>
     </div></div></section>`;
 }
 
@@ -1088,7 +1088,7 @@ function renderChrome(){
   $("#nav").innerHTML = DATA.navigation.primary.map(n=>`<a href="${n.href}">${esc(n.label)}</a>`).join("");
   $("#drawer").innerHTML =
     DATA.navigation.primary.map(n=>`<a class="drawer__link" href="${n.href}">${esc(n.label)}</a>`).join("") +
-    `<a class="btn btn--red btn--block" href="#/contact">${DATA.cta.quote}</a>
+    `<a class="btn btn--red btn--block" href="/contact">${DATA.cta.quote}</a>
      <div class="drawer__contact">
        <a href="tel:+${DATA.contact.phoneRaw}">${txt(DATA.contact.phone)}</a>
        <a href="https://wa.me/${DATA.contact.phoneRaw}" rel="noopener">WhatsApp</a>
@@ -1103,7 +1103,7 @@ function renderChrome(){
           <p style="font-size:.94rem;color:var(--dim);max-width:34ch">${txt(DATA.company.intro)}</p>
         </div>
         <div><h4>Pages</h4><ul>${DATA.navigation.footer.map(n=>`<li><a href="${n.href}">${esc(n.label)}</a></li>`).join("")}</ul></div>
-        <div><h4>Products</h4><ul>${DATA.products.map(p=>`<li><a href="#/products/${esc(p.slug)}">${label(isPh(p.name)?p.category:p.name)}</a></li>`).join("")}</ul></div>
+        <div><h4>Products</h4><ul>${DATA.products.map(p=>`<li><a href="/products/${esc(p.slug)}">${label(isPh(p.name)?p.category:p.name)}</a></li>`).join("")}</ul></div>
         <div><h4>Contact</h4><ul>
           <li><a href="${DATA.contact.mapsLink}" rel="noopener">${txt(DATA.contact.address)}</a></li>
           <li><a href="tel:+${DATA.contact.phoneRaw}">${txt(DATA.contact.phone)}</a></li>
@@ -1183,7 +1183,7 @@ function bindForm(){
     const f = DATA.forms;
     const payload = Object.fromEntries(new FormData(form).entries());
     payload.enquiry_type = form.dataset.type;
-    payload.page = location.hash || "#/";
+    payload.page = location.pathname + location.search;
 
     let ok = false, delivered = false, errMsg = "";
 
@@ -1310,8 +1310,8 @@ function renderStage(){
           (spec("Film") ? '<span>Film <b>'+esc(spec("Film"))+'</b></span>' : '')+
         '</div>'+
         '<div class="btn-row" style="margin-top:12px">'+
-          '<a class="btn btn--primary" href="#/products/'+esc(p.slug)+'">'+DATA.cta.detail+'</a>'+
-          '<a class="btn btn--ghost" href="#/contact?product='+esc(p.slug)+'">'+DATA.cta.enquire+'</a>'+
+          '<a class="btn btn--primary" href="/products/'+esc(p.slug)+'">'+DATA.cta.detail+'</a>'+
+          '<a class="btn btn--ghost" href="/contact?product='+esc(p.slug)+'">'+DATA.cta.enquire+'</a>'+
         '</div>'+
       '</div>'+
     '</div>';
@@ -1411,7 +1411,7 @@ function renderSelector(){
       '<div><p class="meta">Ready</p><h3 class="h3" style="margin-top:12px">'+esc(selState.make+" "+selState.model+" "+selState.year)+'</h3>'+
       '<p class="body-copy" style="margin-top:10px">'+esc(selState.coverage)+' coverage. '+esc(DATA.vehicleData.note)+'</p></div>'+
       '<div class="btn-row"><a class="btn btn--red" href="https://wa.me/'+DATA.contact.phoneRaw+'?text='+encodeURIComponent(msg)+'" rel="noopener">Send on WhatsApp</a>'+
-      '<a class="btn btn--ghost" href="#/contact?vehicle='+encodeURIComponent(selState.make+" "+selState.model+" "+selState.year)+'">Use the enquiry form</a></div></div>';
+      '<a class="btn btn--ghost" href="/contact?vehicle='+encodeURIComponent(selState.make+" "+selState.model+" "+selState.year)+'">Use the enquiry form</a></div></div>';
   }
   body.innerHTML = summary + inner;
 
@@ -1441,15 +1441,15 @@ const ASSIST = {
     ]
   },
   daily: { bot:"City use is mostly parking scuffs, door edges and light scratches. Crystal (180 micron) covers that at the friendliest price, and Silver (190 micron) steps up to a five-year warranty if you want the cushion.",
-    opts:[{label:"Crystal details",href:"#/products/crystal"},{label:"Silver details",href:"#/products/silver"},{label:"Start again",next:"start"}] },
+    opts:[{label:"Crystal details",href:"/products/crystal"},{label:"Silver details",href:"/products/silver"},{label:"Start again",next:"start"}] },
   highway: { bot:"Highway running throws stones at the front end. Gold (200 micron) is the sensible step up — thicker film with a five-year warranty. Diamond (210 micron, eight-year warranty) if you keep cars long.",
-    opts:[{label:"Gold details",href:"#/products/gold"},{label:"Diamond details",href:"#/products/diamond"},{label:"Start again",next:"start"}] },
+    opts:[{label:"Gold details",href:"/products/gold"},{label:"Diamond details",href:"/products/diamond"},{label:"Start again",next:"start"}] },
   premium: { bot:"On a new or premium car the paint is the asset. Platinum (220 micron) is the top of the range, with a lifetime warranty. Diamond is the step below it.",
-    opts:[{label:"Platinum details",href:"#/products/platinum"},{label:"Diamond details",href:"#/products/diamond"},{label:"Start again",next:"start"}] },
+    opts:[{label:"Platinum details",href:"/products/platinum"},{label:"Diamond details",href:"/products/diamond"},{label:"Start again",next:"start"}] },
   interior: { bot:"That is precut territory. Screens, piano-black panels, console and door trims get model-specific patterns, so nothing is trimmed on the car.",
-    opts:[{label:"Precut PPF",href:"#/precut"},{label:"Start again",next:"start"}] },
+    opts:[{label:"Precut PPF",href:"/precut"},{label:"Start again",next:"start"}] },
   gloss: { bot:"For gloss and easier washing, ceramic coating is the answer — a hydrophobic layer over the paint. It also sits happily on top of PPF. Graphene coating goes a step further, with added hardness, heat dissipation and anti-static protection.",
-    opts:[{label:"Ceramic coating",href:"#/ceramic"},{label:"Graphene coating",href:"#/ceramic?section=graphene"},{label:"Start again",next:"start"}] }
+    opts:[{label:"Ceramic coating",href:"/ceramic"},{label:"Graphene coating",href:"/ceramic?section=graphene"},{label:"Start again",next:"start"}] }
 };
 
 function assistHtml(){
@@ -1686,8 +1686,8 @@ function setMeta(path){
 let prefillVehicle = "";
 
 function route(){
-  const raw = (location.hash || "#/").slice(1);
-  const [pathRaw, queryRaw] = raw.split("?");
+  const pathRaw = location.pathname.replace(/\/index\.html$/,"");
+  const queryRaw = location.search.slice(1);
   const path = pathRaw.replace(/\/+$/,"") || "/";
   const query = new URLSearchParams(queryRaw || "");
   const main = $("#main");
@@ -1721,7 +1721,7 @@ function route(){
   if(metaKey) setMeta(metaKey);
 
   // Active nav state
-  const top = "#" + (path.startsWith("/products") ? "/products" : path);
+  const top = path.startsWith("/products") ? "/products" : path.startsWith("/blog") ? "/blog" : path;
   document.querySelectorAll("#nav a").forEach(a=>{
     a.toggleAttribute("aria-current", a.getAttribute("href") === top);
     if(a.getAttribute("href") === top) a.setAttribute("aria-current","page");
@@ -1764,11 +1764,29 @@ function route(){
   const jump = query.get("section") || (path === "/graphene" ? "graphene" : "");
   const target = jump && document.getElementById(jump);
   if(target) requestAnimationFrame(()=> target.scrollIntoView({behavior:"instant", block:"start"}));
-  else if(!location.hash.includes("#/contact?")) window.scrollTo({top:0,behavior:"instant"});
+  else window.scrollTo({top:0,behavior:"instant"});
+  document.querySelector('link[rel="canonical"]').setAttribute("href","https://eagleppf.in"+(path === "/" ? "/" : path));
   main.focus?.();
 }
 
-addEventListener("hashchange", route);
+/* Clean URLs: intercept internal links and use the History API */
+document.addEventListener("click", e=>{
+  if(e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest("a[href]");
+  if(!a || a.target === "_blank" || a.hasAttribute("download")) return;
+  const href = a.getAttribute("href");
+  if(!href.startsWith("/")) return;
+  const u = new URL(href, location.origin);
+  if(/\.\w+$/.test(u.pathname)) return;
+  e.preventDefault();
+  history.pushState(null, "", u.pathname + u.search + u.hash);
+  route();
+});
+addEventListener("popstate", route);
+
+/* Old links like eagleppf.in/#/about still work: convert them to /about */
+if(location.hash.startsWith("#/")) history.replaceState(null, "", location.hash.slice(1));
+
 $("#waBtn").href = "https://wa.me/" + DATA.contact.phoneRaw +
   "?text=" + encodeURIComponent("Hi Eagle PPF, I would like a quote for paint protection film.");
 renderChrome();

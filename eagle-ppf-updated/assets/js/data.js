@@ -28,7 +28,8 @@ const DATA = {
       "/precut":    { title: "Precut PPF — Interior & Exterior | Eagle PPF", desc: "Model-specific precut paint protection film for exterior panels and interior trims. Precision cut, perfect fit." },
       "/ceramic":   { title: "Ceramic & Graphene Coating — Eagle PPF", desc: "Ceramic coating for deep gloss and hydrophobic protection, and graphene coating for superior hardness, heat dissipation and water-spot resistance." },
       "/distributor": { title: "Become a distributor — Eagle PPF", desc: "Distribution and dealership opportunities with Eagle PPF." },
-      "/contact":   { title: "Contact Eagle PPF — New Delhi", desc: "Call or WhatsApp +91 84477 66815. Block B, 76A, Dabri - Palam Rd, Vaishali Colony, Dashrath Puri, New Delhi. Tuesday to Sunday, 10:30 AM to 7:00 PM." }
+      "/contact":   { title: "Contact Eagle PPF — New Delhi", desc: "Call or WhatsApp +91 84477 66815. Block B, 76A, Dabri - Palam Rd, Vaishali Colony, Dashrath Puri, New Delhi. Tuesday to Sunday, 10:30 AM to 7:00 PM." },
+      "/blog":      { title: "Blog — Paint Protection Film Guides | Eagle PPF", desc: "Guides and answers on paint protection film, ceramic and graphene coating, and car paint care from the Eagle PPF team." }
     }
   },
 
@@ -41,7 +42,8 @@ const DATA = {
       { label: "Precut",      href: "/precut" },
       { label: "Ceramic",     href: "/ceramic" },
       { label: "Distributor", href: "/distributor" },
-      { label: "Contact",     href: "/contact" }
+      { label: "Contact",     href: "/contact" },
+      { label: "Blog",        href: "/blog" }
     ],
     footer: [
       { label: "Home", href: "/" },
@@ -50,7 +52,8 @@ const DATA = {
       { label: "Precut PPF", href: "/precut" },
       { label: "Ceramic & graphene coating", href: "/ceramic" },
       { label: "Become a distributor", href: "/distributor" },
-      { label: "Contact us", href: "/contact" }
+      { label: "Contact us", href: "/contact" },
+      { label: "Blog", href: "/blog" }
     ]
   },
 
@@ -470,7 +473,36 @@ const DATA = {
       "GST details, for billing"
     ]
   },
-
+  blog: {
+    title: "The Eagle PPF blog.",
+    intro: "Guides and straight answers on paint protection film, coatings and keeping a car's paint in good shape.",
+    posts: [
+      {
+        slug: "what-is-paint-protection-film",
+        title: "What is paint protection film?",
+        date: "2026-12-04",
+        category: "Guide",
+        excerpt: "A clear TPU film applied over the paint so chips, scuffs and wash marks land on the film instead of the finish.",
+        body: [
+          "Paint protection film (PPF) is a transparent, self-healing film fitted over a car's painted panels.",
+          "Stone chips, light scratches and everyday wear land on the film instead of the clear coat. If the car is sold or the film is replaced, it can be removed, leaving the original paint underneath.",
+          "Eagle PPF is built on 100% TPU, in five grades from Crystal (180 micron) to Platinum (220 micron)."
+        ]
+      },
+      {
+        slug: "ppf-vs-ceramic-coating",
+        title: "PPF vs ceramic coating: which one do you need?",
+        date: "2026-12-01",
+        category: "Guide",
+        excerpt: "They do different jobs, and they work well together.",
+        body: [
+          "PPF is a physical film layer that takes the impact from chips and scuffs.",
+          "Ceramic coating is a hydrophobic, high-gloss layer that makes the paint easier to wash and keeps contamination off the surface.",
+          "Many owners fit PPF on high-impact areas and add a coating over the top. Tell us how you use the car and we will suggest the right combination."
+        ]
+      }
+    ]
+  },
   /* ---- FORM DELIVERY ----------------------------------------------------
      Enquiry form ko email tak pahunchane ke do raste hain. Dono ready hain,
      bas mode set karna hai.

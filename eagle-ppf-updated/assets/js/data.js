@@ -19,16 +19,17 @@ const DATA = {
     name: "Eagle PPF",
     tagline: "Paint protection film",
     domain: "eagleppf.in",
-    build: "20261205-A",   // footer me dikhta hai — kaunsa version live hai, turant pata chal jaye
+    build: "20260926-M",   // footer me dikhta hai — kaunsa version live hai, turant pata chal jaye
     // Per-route <title> and meta description. Used by the router for SEO.
     meta: {
-      "/":          { title: "Paint Protection Film in New Delhi | Eagle PPF", desc: "Eagle PPF supplies premium 100% TPU paint protection film and installs it in-house. Five grades, up to lifetime warranty. 11+ years, pan-India service." },
-      "/about":     { title: "About Eagle PPF \u2014 11+ Years in Paint Protection Film", desc: "Established in 2015, Eagle PPF supplies and installs premium TPU paint protection film. Meet the founder and the story behind the brand." },
-      "/paint-protection-film": { title: "Paint Protection Film India | Crystal to Platinum | Eagle PPF", desc: "Compare five grades of 100% TPU paint protection film from Eagle PPF: 180 to 220 micron, self-healing, with 3-year to lifetime warranty." },
-      "/precut":    { title: "Precut PPF for Cars \u2014 Interior & Exterior | Eagle PPF", desc: "Model-specific precut paint protection film for exterior panels and interior trims. Precision cut, perfect fit, no trimming on your paint." },
-      "/ceramic":   { title: "Ceramic & Graphene Coating for Cars | Eagle PPF", desc: "Ceramic coating for deep gloss and hydrophobic protection, and graphene coating for superior hardness, heat dissipation and water-spot resistance." },
-      "/distributor": { title: "PPF Distributor & Dealership Opportunity | Eagle PPF", desc: "Become an Eagle PPF distributor. Sell the full five-grade paint protection film range with stated warranties and pan-India dispatch." },
-      "/contact":   { title: "Contact Eagle PPF \u2014 Call, WhatsApp or Visit in New Delhi", desc: "Call or WhatsApp +91 84477 66815. Block B, 76A, Dabri - Palam Rd, Vaishali Colony, Dashrath Puri, New Delhi. Tuesday to Sunday, 10:30 AM to 7:00 PM." }
+      "/":          { title: "Eagle PPF — Paint Protection Film Supply & Installation | New Delhi", desc: "Premium paint protection film supply and expert installation under one roof. Five grades from Crystal to Platinum. 11+ years, pan-India service." },
+      "/about":     { title: "About Eagle PPF — 11+ years in paint protection", desc: "Established 2015. Film supply and in-house installation, built on quality material, precision application and customer trust." },
+      "/products":  { title: "PPF Range — Crystal, Silver, Gold, Diamond, Platinum | Eagle PPF", desc: "Five grades of 100% TPU paint protection film: 180 to 220 microns, with warranties up to lifetime." },
+      "/precut":    { title: "Precut PPF — Interior & Exterior | Eagle PPF", desc: "Model-specific precut paint protection film for exterior panels and interior trims. Precision cut, perfect fit." },
+      "/ceramic":   { title: "Ceramic & Graphene Coating — Eagle PPF", desc: "Ceramic coating for deep gloss and hydrophobic protection, and graphene coating for superior hardness, heat dissipation and water-spot resistance." },
+      "/distributor": { title: "Become a distributor — Eagle PPF", desc: "Distribution and dealership opportunities with Eagle PPF." },
+      "/contact":   { title: "Contact Eagle PPF — New Delhi", desc: "Call or WhatsApp +91 84477 66815. Block B, 76A, Dabri - Palam Rd, Vaishali Colony, Dashrath Puri, New Delhi. Tuesday to Sunday, 10:30 AM to 7:00 PM." },
+      "/blog":      { title: "Blog — Paint Protection Film Guides | Eagle PPF", desc: "Guides and answers on paint protection film, ceramic and graphene coating, and car paint care from the Eagle PPF team." }
     }
   },
 
@@ -37,20 +38,22 @@ const DATA = {
     primary: [
       { label: "Home",        href: "/" },
       { label: "About",       href: "/about" },
-      { label: "PPF Films",   href: "/paint-protection-film" },
+      { label: "PPF Films",   href: "/products" },
       { label: "Precut",      href: "/precut" },
       { label: "Ceramic",     href: "/ceramic" },
       { label: "Distributor", href: "/distributor" },
-      { label: "Contact",     href: "/contact" }
+      { label: "Contact",     href: "/contact" },
+      { label: "Blog",        href: "/blog" }
     ],
     footer: [
       { label: "Home", href: "/" },
       { label: "About & founder", href: "/about" },
-      { label: "PPF series", href: "/paint-protection-film" },
+      { label: "PPF series", href: "/products" },
       { label: "Precut PPF", href: "/precut" },
       { label: "Ceramic & graphene coating", href: "/ceramic" },
       { label: "Become a distributor", href: "/distributor" },
-      { label: "Contact us", href: "/contact" }
+      { label: "Contact us", href: "/contact" },
+      { label: "Blog", href: "/blog" }
     ]
   },
 
@@ -127,13 +130,13 @@ const DATA = {
   /* ---- data/products.ts -------------------------------------------------
      Add a product by copying one object. Nothing else in the site changes:
      the products grid, the dropdown in the quote form, the related-products
-     strip and the /paint-protection-film/<slug> page all read from this array. */
+     strip and the /products/<slug> page all read from this array. */
   products: [
     {
       slug:"crystal", name:"Crystal", series:"Crystal Series", tier:1,
       micron:180, accent:"#4EC8E8", tagline:"Protect your pride",
       category:"Paint protection film", status:"available",
-      image:"/assets/img/products/crystal.jpg",
+      image:"assets/img/products/crystal.jpg",
       shortDescription:{ ph:false, text:"Entry-level protection with the clarity and finish kept intact." },
       description:{ ph:false, text:"Our entry-level film, designed for car owners who want reliable, affordable protection without compromising on clarity and finish. Built on the same 100% TPU construction as the rest of the range." },
       gallery:[],
@@ -151,7 +154,7 @@ const DATA = {
       slug:"silver", name:"Silver", series:"Silver Series", tier:2,
       micron:190, accent:"#C6CBD2", tagline:"Protect your pride",
       category:"Paint protection film", status:"available",
-      image:"/assets/img/products/silver.jpg",
+      image:"assets/img/products/silver.jpg",
       shortDescription:{ ph:false, text:"Thicker film for daily driving, with a 5-year warranty." },
       description:{ ph:false, text:"A step up in durability and thickness, Silver offers stronger everyday protection backed by a 5-year warranty for added peace of mind." },
       gallery:[],
@@ -169,7 +172,7 @@ const DATA = {
       slug:"gold", name:"Gold", series:"Gold Series", tier:3,
       micron:200, accent:"#D4A73C", tagline:"Protect your pride",
       category:"Paint protection film", status:"available",
-      image:"/assets/img/products/gold.jpg",
+      image:"assets/img/products/gold.jpg",
       shortDescription:{ ph:false, text:"Thicker 200 micron film with a 5-year warranty." },
       description:{ ph:false, text:"Built for car owners who want extended protection and confidence, Gold combines a thicker 200 micron film with a 5-year warranty." },
       gallery:[],
@@ -187,7 +190,7 @@ const DATA = {
       slug:"diamond", name:"Diamond", series:"Diamond Series", tier:4,
       micron:210, accent:"#7FB7F0", tagline:"Protect your pride",
       category:"Paint protection film", status:"available",
-      image:"/assets/img/products/diamond.jpg",
+      image:"assets/img/products/diamond.jpg",
       shortDescription:{ ph:false, text:"Premium grade: thicker, tougher, built to last." },
       description:{ ph:false, text:"Our premium-grade film for those who demand serious long-term protection — thicker, tougher, and built to last." },
       gallery:[],
@@ -205,7 +208,7 @@ const DATA = {
       slug:"platinum", name:"Platinum", series:"Platinum Series", tier:5,
       micron:220, accent:"#E3E7EC", tagline:"The ultimate shield",
       category:"Paint protection film", status:"available",
-      image:"/assets/img/products/platinum.jpg",
+      image:"assets/img/products/platinum.jpg",
       shortDescription:{ ph:false, text:"The top of the range: 220 micron with a lifetime warranty." },
       description:{ ph:false, text:"The pinnacle of our range. Platinum offers unmatched thickness and a lifetime warranty — true end-to-end protection for the life of your vehicle." },
       gallery:[],
@@ -257,9 +260,9 @@ const DATA = {
   precut: {
     title: "Eagle PPF Precut",
     tagline: "Precision cut. Perfect fit. Complete protection.",
-    image: "/assets/img/products/precut-1.jpg",
-    image2: "/assets/img/products/precut-2.jpg",
-    cardImage: "/assets/img/products/precut-card.jpg",   // home page ka Precut card thumbnail — poora composite (Ceramic/Graphene card jaisa)
+    image: "assets/img/products/precut-1.jpg",
+    image2: "assets/img/products/precut-2.jpg",
+    cardImage: "assets/img/products/precut-card.jpg",   // home page ka Precut card thumbnail — poora composite (Ceramic/Graphene card jaisa)
     intro: "Precut PPF is cut to a vehicle's own pattern before it reaches the car — no guesswork, no trimming on paint. And it is not only for the outside: the same precision covers the panels inside the cabin that pick up marks fastest.",
     exterior: [
       "Bonnet and fenders", "Front bumper", "Headlights", "ORVMs",
@@ -283,7 +286,7 @@ const DATA = {
   ceramic: {
     title: "Eagle PPF Ceramic Coating",
     tagline: "Unmatched gloss. Powerful protection. Effortless maintenance.",
-    image: "/assets/img/products/ceramic.jpg",
+    image: "assets/img/products/ceramic.jpg",
     intro: "A premium protective coating designed to enhance vehicle gloss while adding a protective barrier against everyday contaminants and environmental elements.",
     protects: ["Water spots", "Road grime", "UV exposure", "Chemical contaminants", "Everyday environmental contamination"],
     reasons: [
@@ -306,7 +309,7 @@ const DATA = {
   graphene: {
     title: "Eagle PPF Graphene Coating",
     tagline: "The future of paint protection is here",
-    image: "/assets/img/products/graphene-coating-v2.jpg",
+    image: "assets/img/products/graphene-coating-v2.jpg",
     intro: "Graphene Coating is the latest evolution in paint protection technology. Infused with graphene particles, it offers superior hardness, heat dissipation, and anti-static properties compared to traditional ceramic coatings.",
     protects: ["Water spots", "Dust and fine particles", "Heat and thermal shock", "UV exposure", "Environmental contaminants"],
     about: [
@@ -470,7 +473,36 @@ const DATA = {
       "GST details, for billing"
     ]
   },
-
+  blog: {
+    title: "The Eagle PPF blog.",
+    intro: "Guides and straight answers on paint protection film, coatings and keeping a car's paint in good shape.",
+    posts: [
+      {
+        slug: "what-is-paint-protection-film",
+        title: "What is paint protection film?",
+        date: "2026-12-04",
+        category: "Guide",
+        excerpt: "A clear TPU film applied over the paint so chips, scuffs and wash marks land on the film instead of the finish.",
+        body: [
+          "Paint protection film (PPF) is a transparent, self-healing film fitted over a car's painted panels.",
+          "Stone chips, light scratches and everyday wear land on the film instead of the clear coat. If the car is sold or the film is replaced, it can be removed, leaving the original paint underneath.",
+          "Eagle PPF is built on 100% TPU, in five grades from Crystal (180 micron) to Platinum (220 micron)."
+        ]
+      },
+      {
+        slug: "ppf-vs-ceramic-coating",
+        title: "PPF vs ceramic coating: which one do you need?",
+        date: "2026-12-01",
+        category: "Guide",
+        excerpt: "They do different jobs, and they work well together.",
+        body: [
+          "PPF is a physical film layer that takes the impact from chips and scuffs.",
+          "Ceramic coating is a hydrophobic, high-gloss layer that makes the paint easier to wash and keeps contamination off the surface.",
+          "Many owners fit PPF on high-impact areas and add a coating over the top. Tell us how you use the car and we will suggest the right combination."
+        ]
+      }
+    ]
+  },
   /* ---- FORM DELIVERY ----------------------------------------------------
      Enquiry form ko email tak pahunchane ke do raste hain. Dono ready hain,
      bas mode set karna hai.
@@ -502,7 +534,7 @@ const DATA = {
          "mailto"    -> sirf mail app
          "preview"   -> kuch nahi bhejta, sirf UI                             */
     mode: "auto",
-    serverEndpoint: "/contact.php",
+    serverEndpoint: "contact.php",
     cloudflareEndpoint: "/api/enquiry",
     mailtoTo: "Eagleppf@gmail.com",
     web3formsKey: "",
@@ -517,8 +549,21 @@ const DATA = {
    whole site updates; no component references the logo directly.
    ========================================================================== */
 const ASSETS = {
-  mark:   "/assets/img/eagle-mark.png",
-  lockup: "/assets/img/eagle-lockup-chrome.png",   // footer logo (supplied chrome lockup)
-  about:  "/assets/img/about-eagle-range.jpg"     // Home > About Eagle PPF ki photo
+  mark:   "assets/img/eagle-mark.png",
+  lockup: "assets/img/eagle-lockup-chrome.png",   // footer logo (supplied chrome lockup)
+  about:  "assets/img/about-eagle-range.jpg"     // Home > About Eagle PPF ki photo
   // CTA band ("Tell us about the car") ka background: assets/img/cta-band-bg.jpg (style.css me)
 };
+
+/* Clean URLs: make asset paths root-relative so they work on /products/crystal etc. */
+(function abs(o){
+  for(const k in o){
+    const v = o[k];
+    if(typeof v === "string"){
+      if(v.startsWith("assets/") || v === "contact.php") o[k] = "/" + v;
+    } else if(v && typeof v === "object") abs(v);
+  }
+})(DATA);
+(function(o){
+  for(const k in o) if(typeof o[k] === "string" && o[k].startsWith("assets/")) o[k] = "/" + o[k];
+})(ASSETS);

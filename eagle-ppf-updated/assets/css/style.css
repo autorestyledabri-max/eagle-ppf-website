@@ -787,3 +787,11 @@ html,body{overflow-x:clip}
   box-shadow:0 14px 34px rgba(0,0,0,.45);transition:background .25s}
 .wa:hover{background:#C4151C}
 @media (max-width:640px){.wa{padding:13px 16px;font-size:.86rem}}
+/* ---- Lead popup ---- */
+.popup{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:20px;background:rgba(0,0,0,.74);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease}
+.popup.is-open{opacity:1;visibility:visible}
+.popup__card{position:relative;width:min(580px,100%);max-height:calc(100vh - 40px);overflow-y:auto;background:var(--panel,#111214);border:1px solid var(--line,#2a2c31);border-top:2px solid var(--red,#e30613);padding:36px;transform:translateY(18px);transition:transform .3s ease}
+.popup.is-open .popup__card{transform:none}
+.popup__close{position:absolute;top:8px;right:10px;width:40px;height:40px;background:none;border:0;color:var(--white,#fff);font-size:28px;line-height:1;cursor:pointer}
+.popup__close:hover{color:var(--red,#e30613)}
+@media (max-width:560px){.popup__card{padding:28px 20px}}

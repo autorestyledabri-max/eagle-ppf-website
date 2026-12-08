@@ -1732,23 +1732,12 @@ function initMotion(){
    LEAD POPUP — opens 20 seconds after the visitor lands, then stays away
    for 7 days (whether they send it or close it).
    ========================================================================== */
-const POPUP_DELAY = 20000;            // 20 seconds, in milliseconds
-const POPUP_KEY   = "eaglePopupSeen";
-
-function popupSeen(){
-  try{ return Date.now() - (parseInt(localStorage.getItem(POPUP_KEY),10) || 0) < 7*24*60*60*1000; }
-  catch(e){ return false; }
-}
-function popupMark(){
-  try{ localStorage.setItem(POPUP_KEY, String(Date.now())); }catch(e){}
-}
+const POPUP_DELAY = 3000;                          // 20 seconds, in milliseconds
+const POPUP_EMAIL = "autorestyle.dabri@gmail.com";  // where popup enquiries go
+const POPUP_WEB3_KEY = "3f456783-5400-490b-be94-4db59551020f";       // key from web3forms.com
 
 function initPopup(){
-  if(popupSeen()) return;
-  setTimeout(()=>{
-    if(location.pathname === "/contact") return;   // they are already on the enquiry form
-    openPopup();
-  }, POPUP_DELAY);
+  setTimeout(openPopup, POPUP_DELAY);
 }
 
 function openPopup(){
@@ -1800,7 +1789,6 @@ function openPopup(){
 
   const onKey = e => { if(e.key === "Escape") close(); };
   function close(){
-    popupMark();
     el.classList.remove("is-open");
     document.body.style.overflow = "";
     document.removeEventListener("keydown", onKey);
@@ -1841,28 +1829,21 @@ function openPopup(){
     };
 
     let sent = false, viaMail = false;
-    if(f.web3formsKey){
+    if(POPUP_WEB3_KEY && POPUP_WEB3_KEY !== "PASTE-YOUR-KEY-HERE"){
       try{
         const r = await fetch(f.web3formsEndpoint, { method:"POST", headers:{ "Content-Type":"application/json", Accept:"application/json" },
-          body: JSON.stringify({ access_key:f.web3formsKey, from_name:"Eagle PPF website",
-            subject: f.subjectPrefix + " \u2014 " + payload.profile + " \u2014 " + payload.name, ...payload }) });
+          body: JSON.stringify({ access_key:POPUP_WEB3_KEY, from_name:"Eagle PPF website popup",
+            subject: "Popup lead \u2014 " + payload.profile + " \u2014 " + payload.name, ...payload }) });
         sent = r.ok;
       }catch(err){}
     }
-    if(!sent) for(const url of [f.cloudflareEndpoint, f.serverEndpoint]){
-      try{
-        const r = await fetch(url, { method:"POST", headers:{ "Content-Type":"application/json", Accept:"application/json" }, body: JSON.stringify(payload) });
-        if(r.ok){ sent = true; break; }
-      }catch(err){}
-    }
     if(!sent){
-      window.location.href = "mailto:" + f.mailtoTo +
-        "?subject=" + encodeURIComponent(f.subjectPrefix + " \u2014 " + payload.profile + " \u2014 " + payload.name) +
+      // Last resort: open the visitor's mail app, addressed to the same inbox
+      window.location.href = "mailto:" + POPUP_EMAIL +
+        "?subject=" + encodeURIComponent("Popup lead \u2014 " + payload.profile + " \u2014 " + payload.name) +
         "&body=" + encodeURIComponent("Name: "+payload.name+"\nPhone: "+payload.phone+"\nEmail: "+payload.email+"\n"+payload.message);
       sent = true; viaMail = true;
     }
-
-    popupMark();
     document.getElementById("popupBody").innerHTML =
       '<p class="meta">Sent</p><h2 class="h3" style="margin:12px 0 10px">Thank you</h2>'+
       '<p class="body-copy">'+(viaMail

@@ -1732,7 +1732,7 @@ function initMotion(){
    LEAD POPUP — opens 20 seconds after the visitor lands, then stays away
    for 7 days (whether they send it or close it).
    ========================================================================== */
-const POPUP_DELAY = 3000;                          // 20 seconds, in milliseconds
+const POPUP_DELAY = 20000;                          // 20 seconds, in milliseconds
 const POPUP_EMAIL = "autorestyle.dabri@gmail.com";  // where popup enquiries go
 const POPUP_WEB3_KEY = "3f456783-5400-490b-be94-4db59551020f";       // key from web3forms.com
 

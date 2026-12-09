@@ -215,6 +215,146 @@ const DATA = {
     }
   ],
 
+  /* ---- /paint-protection-film page ka extra content (Word file se) -------
+     Yahan text badlo - page apne aap update ho jaata hai. -------------- */
+  ppfPage: {
+    "h1": "Paint Protection Film — Premium TPU & PCU PPF by Eagle",
+    "intro": [
+      "Your car is an investment, and over time sun, dust, rain, stone chips and scratches damage its paint shine. Paint protection film (PPF) is a clear, long-lasting layer applied over your car’s paint to protect it every day.",
+      "Eagle PPF is the best Indian brand in the auto PPF industry since 2014. We are globally known for providing the best TPU & PCU PPF. We are a trusted TPU film and PCU film supplier, and we also do professional installation. Whether you are a car owner, detailing studio or dealer, Eagle offers quality film at an affordable price."
+    ],
+    "whatIs": {
+      "title": "What Is Paint Protection Film?",
+      "paras": [
+        "Paint protection film is a thin, clear and flexible film. It is also known as car PPF film, PPF film or car paint film. It is applied on the car body to protect the original paint.",
+        "It forms a protective layer between your car’s original paint and the outside elements. A good quality paint protection film may help to minimise the effect of stone chips, light scratches, road debris and environmental pollutants.",
+        "There are various types of modern car paint protection film. They include TPU paint protection film, other specialised PPF films, gloss PPF, matte paint protection film and satin PPF.",
+        "In contrast to traditional car paint protection systems, PPF offers a physical barrier of film over the painted surfaces of the vehicle.",
+        "Eagle focuses on TPU and PCU PPF films that are used in paint protection applications."
+      ]
+    },
+    "types": {
+      "title": "Types of Paint Protection Film",
+      "lead": [
+        "Choosing the right paint protection film depends on your car, budget, appearance and protection requirements.",
+        "Here are some of the most common types of paint protection film available in the automotive market."
+      ],
+      "items": [
+        {
+          "title": "TPU Paint Protection Film",
+          "paras": [
+            "TPU paint protection film is made using Thermoplastic Polyurethane material.",
+            "It is generally used in premium car paint protection film applications due to its flexibility, impact and chemical resistance, self-healing and instant self-healing property, and suitability for protective film construction."
+          ]
+        },
+        {
+          "title": "PCU Paint Protection Film",
+          "paras": [
+            "PCU PPF is another product category, known for its non-yellowing property because of its Polycarbonate Urethane material.",
+            "Aliphatic PPF offers excellent UV resistance, anti-yellowing, superior optical clarity, high gloss, self-healing properties, chemical resistance, flexibility and long-lasting paint protection."
+          ]
+        }
+      ],
+      "closing": "Eagle aims to bring TPU and PCU PPF film solutions to the automotive protection market."
+    },
+    "finishes": {
+      "title": "Finishes of Paint Protection Films",
+      "items": [
+        {
+          "title": "Gloss Finish Paint Protection Film",
+          "image": "/assets/img/finishes/gloss-finish-ppf.jpg",
+          "imageAlt": "Gloss finish paint protection film on a white car with Eagle PPF, front, rear and side views",
+          "imageH": 1067,
+          "paras": [
+            "Gloss PPF is perfect for those who want to keep their vehicle looking shiny.",
+            "Gloss paint protection film offers a smooth, shiny finish and protects the original paint.",
+            "It is a popular choice for luxury and premium cars and for customers who like a showroom shine."
+          ]
+        },
+        {
+          "title": "Matte Finish Paint Protection Film",
+          "image": "/assets/img/finishes/matte-finish-ppf.jpg",
+          "imageAlt": "Matte finish paint protection film on a red car with Eagle PPF, front, side and rear views",
+          "imageH": 1071,
+          "paras": [
+            "Matte paint protection film is designed for customers who want a sophisticated non-glossy appearance.",
+            "It can give a glossy painted car a stylish matte look while providing a protective film layer.",
+            "Matte PPFs are becoming more popular with customers looking for a unique and modern finish for their car."
+          ]
+        },
+        {
+          "title": "Satin Finish Paint Protection Film",
+          "image": "/assets/img/finishes/satin-finish-ppf.jpg",
+          "imageAlt": "Satin finish paint protection film on a red car with Eagle PPF, front, side and rear views",
+          "imageH": 1066,
+          "paras": [
+            "Satin PPF gives you a finish between gloss and matte.",
+            "The result is a smooth, soft-sheen appearance without the high reflection of a glossy finish or the flat look of traditional matte finishes.",
+            "Satin finish PPF is a great styling choice for customers who want a subtle and premium finish."
+          ]
+        }
+      ]
+    },
+    "why": {
+      "title": "Why Choose Eagle PPF — Premium Quality & Advanced Paint Protection",
+      "items": [
+        {
+          "title": "Premium Material",
+          "text": "Eagle PPF offers non-yellowing properties for long-lasting clarity and superior auto paint protection by using Lubrizol-grade Aliphatic TPU PPF and PCU PPF."
+        },
+        {
+          "title": "Crystal-Clear Clarity",
+          "text": "Eagle Paint Protection Film helps maintain the original paint colour and natural appearance of your car because of its excellent transparency and colour stability."
+        },
+        {
+          "title": "Advanced Top Coat",
+          "text": "Eagle PPF has hydrophobic, stain- and chemical-resistant, self-healing and instant self-healing top-coat technology for improved surface protection and a premium finish."
+        },
+        {
+          "title": "USA Ashland Adhesive",
+          "text": "USA Ashland adhesive, which has been developed to reduce glue residue on the vehicle’s paint surface after expert PPF removal, is used in all Eagle Paint Protection Films."
+        },
+        {
+          "title": "Multiple Thickness Options",
+          "text": "Eagle TPU and PCU Paint Protection Films come in a range of thicknesses, from 180 to 220 microns, suitable for different protection needs."
+        },
+        {
+          "title": "E-Warranty",
+          "text": "Eagle PPF provides warranty coverage ranging from 3 years to lifetime, depending on the selected product series and the relevant e-warranty conditions."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What is the best paint protection film?",
+          "a": "The ideal paint protection film is a clear, self-healing TPU or PCU film from a trusted manufacturer that comes with a warranty. Eagle PPF provides both."
+        },
+        {
+          "q": "What is the difference between TPU PPF and PCU PPF?",
+          "a": "Both are excellent. TPU is widely used for self-healing and strength. PCU has a clean finish, is smooth, and is simple to install. Our team can help you decide."
+        },
+        {
+          "q": "Does PPF damage my original paint?",
+          "a": "No. PPF is safe to remove and protects the paint when installed by expert PPF installers."
+        },
+        {
+          "q": "What is Instant Self-Healing PPF?",
+          "a": "Instant self-healing PPF is designed to recover from certain minor surface scratches quickly. The actual recovery time depends on the product’s chemical structure and the surrounding environment."
+        },
+        {
+          "q": "What is a satin finish PPF?",
+          "a": "Satin PPF sits between glossy and matte textures and provides a delicate shine. Customers who like a slightly luxurious look can use it."
+        },
+        {
+          "q": "PPF coating vs PPF film — what is the difference?",
+          "a": "Many people search for PPF coating, PPF car coating or PPF coating for car. However, PPF is not a liquid coating; it is a film. Ceramic coating is a thin liquid layer, while PPF is thick and offers strong protection against chipping and scratches. To get the best results, most customers install PPF first and apply ceramic coating on top."
+        }
+      ]
+    }
+  },
+
   productsIntro: "At Eagle PPF we offer five distinct grades of paint protection film, each engineered to match different needs, budgets and levels of protection. Whether you want essential coverage or the ultimate long-term shield for your vehicle, there is an Eagle PPF grade built for you.",
 
   /* ---- Benefits of paint protection film (category information, safe) --- */

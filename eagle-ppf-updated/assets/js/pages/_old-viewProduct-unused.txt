@@ -1,0 +1,68 @@
+function viewProduct(slug){
+  const p = DATA.products.find(x=>x.slug===slug);
+  if(!p) return view404();
+  const related = DATA.products.filter(x=>x.slug!==slug).slice(0,3);
+  const spec = k => (p.specifications.find(x=>x.label===k)||{}).value || "";
+  return `
+  <section class="series-hero section section--tight" style="--acc:${esc(p.accent)}">
+    <div class="wrap">
+      <p class="meta" style="margin-bottom:26px"><a href="/paint-protection-film" style="color:var(--faint)">PPF films</a> / ${esc(p.name)}</p>
+      <div class="pd__top">
+        <div class="series-shot parallax" data-speed="0.04">
+          <img src="${esc(p.image)}" alt="Eagle PPF ${esc(p.name)} Series ${p.micron} micron paint protection film" />
+        </div>
+        <div>
+          <span class="card__cat" style="color:${esc(p.accent)}">${esc(p.series)}</span>
+          <h1 class="h1" style="margin:12px 0 0">${esc(p.name)}</h1>
+          <div class="micron-big"><b class="count" data-count="${p.micron}">0</b><span>micron</span></div>
+          <p class="lead">${txt(p.description)}</p>
+          <p style="margin-top:18px;font-family:var(--font-display);letter-spacing:.22em;text-transform:uppercase;color:${esc(p.accent)}">${esc(p.tagline)}</p>
+          <div class="btn-row" style="margin-top:32px">
+            <a class="btn btn--red" href="/contact?product=${esc(p.slug)}">${DATA.cta.enquire}</a>
+            <a class="btn btn--ghost" href="/paint-protection-film">All series</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="--acc:${esc(p.accent)}">
+    <div class="wrap">
+      <div class="sec-head"><p class="meta">Features</p><h2 class="h2">What this film does</h2></div>
+      <div class="feat-grid">
+        ${p.features.map(f=>`<div class="feat">${ICONS.tick}<span>${esc(f)}</span></div>`).join("")}
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-graphite">
+    <div class="wrap split">
+      <div>
+        <p class="meta">Numbers</p>
+        <h2 class="h2" style="margin-top:14px">Specifications</h2>
+        <table class="spec" style="margin-top:22px">
+          <tbody>${p.specifications.map(x=>`<tr><th scope="row">${esc(x.label)}</th><td>${esc(x.value)}</td></tr>`).join("")}</tbody>
+        </table>
+        <p class="note" style="margin-top:16px">Anything not listed here — finish options or coverage for a particular panel — is confirmed with your quotation.</p>
+      </div>
+      <div>
+        <p class="meta">Cover</p>
+        <h2 class="h2" style="margin-top:14px">Warranty</h2>
+        <div style="margin-top:22px;padding:24px;border:1px solid var(--line);border-left:2px solid ${esc(p.accent)};background:var(--panel)">
+          <p style="font-size:1.06rem;color:var(--white)">${txt(p.warranty)}</p>
+          <p class="note" style="margin-top:10px">Warranty is registered at the time of installation and confirmed in writing with the job card.</p>
+        </div>
+        <h3 class="h3" style="margin:34px 0 16px">Typical applications</h3>
+        <div class="chips">${p.applications.map(a=>`<span class="chip">${esc(a)}</span>`).join("")}</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head"><p class="meta">The rest of the range</p><h2 class="h2">Other series</h2></div>
+      <div class="grid-3">${related.map(productCard).join("")}</div>
+    </div>
+  </section>
+  ${ctaBand("Ask about "+esc(p.name)+".","Send the vehicle and the coverage you have in mind and we will quote it.",true,false)}`;
+}

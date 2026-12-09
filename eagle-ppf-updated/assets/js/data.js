@@ -21,16 +21,7 @@ const DATA = {
     domain: "eagleppf.in",
     build: "20260926-M",   // footer me dikhta hai — kaunsa version live hai, turant pata chal jaye
     // Per-route <title> and meta description. Used by the router for SEO.
-    meta: {
-      "/":          { title: "Eagle PPF — Paint Protection Film Supply & Installation | New Delhi", desc: "Premium paint protection film supply and expert installation under one roof. Five grades from Crystal to Platinum. 11+ years, pan-India service." },
-      "/about":     { title: "About Eagle PPF — 11+ years in paint protection", desc: "Established 2015. Film supply and in-house installation, built on quality material, precision application and customer trust." },
-      "/products":  { title: "PPF Range — Crystal, Silver, Gold, Diamond, Platinum | Eagle PPF", desc: "Five grades of 100% TPU paint protection film: 180 to 220 microns, with warranties up to lifetime." },
-      "/precut":    { title: "Precut PPF — Interior & Exterior | Eagle PPF", desc: "Model-specific precut paint protection film for exterior panels and interior trims. Precision cut, perfect fit." },
-      "/ceramic":   { title: "Ceramic & Graphene Coating — Eagle PPF", desc: "Ceramic coating for deep gloss and hydrophobic protection, and graphene coating for superior hardness, heat dissipation and water-spot resistance." },
-      "/distributor": { title: "Become a distributor — Eagle PPF", desc: "Distribution and dealership opportunities with Eagle PPF." },
-      "/contact":   { title: "Contact Eagle PPF — New Delhi", desc: "Call or WhatsApp +91 84477 66815. Block B, 76A, Dabri - Palam Rd, Vaishali Colony, Dashrath Puri, New Delhi. Tuesday to Sunday, 10:30 AM to 7:00 PM." },
-      "/blog":      { title: "Blog — Paint Protection Film Guides | Eagle PPF", desc: "Guides and answers on paint protection film, ceramic and graphene coating, and car paint care from the Eagle PPF team." }
-    }
+    meta: {}   // meta ab har page ki apni file me hai: assets/js/pages/<page>.js
   },
 
   /* ---- data/navigation.ts ---------------------------------------------- */
@@ -38,7 +29,7 @@ const DATA = {
     primary: [
       { label: "Home",        href: "/" },
       { label: "About",       href: "/about" },
-      { label: "PPF Films",   href: "/products" },
+      { label: "PPF Films",   href: "/paint-protection-film" },
       { label: "Precut",      href: "/precut" },
       { label: "Ceramic",     href: "/ceramic" },
       { label: "Distributor", href: "/distributor" },
@@ -48,7 +39,7 @@ const DATA = {
     footer: [
       { label: "Home", href: "/" },
       { label: "About & founder", href: "/about" },
-      { label: "PPF series", href: "/products" },
+      { label: "PPF series", href: "/paint-protection-film" },
       { label: "Precut PPF", href: "/precut" },
       { label: "Ceramic & graphene coating", href: "/ceramic" },
       { label: "Become a distributor", href: "/distributor" },
@@ -127,13 +118,13 @@ const DATA = {
     requirementOptions: ["Full body coverage","Front end / high-impact areas","Selected panels","Interior surfaces","Bulk / dealer supply","Not sure yet"]
   },
 
-  /* ---- data/products.ts -------------------------------------------------
+  /* ---- data/paint-protection-film.ts -------------------------------------------------
      Add a product by copying one object. Nothing else in the site changes:
      the products grid, the dropdown in the quote form, the related-products
-     strip and the /products/<slug> page all read from this array. */
+     strip and the /paint-protection-film/<slug> page all read from this array. */
   products: [
     {
-      slug:"crystal", name:"Crystal", series:"Crystal Series", tier:1,
+      slug:"crystal", metaTitle:"Crystal Series PPF — 180 Micron, 3 Year Warranty | Eagle PPF", metaDesc:"Eagle PPF Crystal: entry-level 100% TPU paint protection film, 180 micron, 3 year warranty.", name:"Crystal", series:"Crystal Series", tier:1,
       micron:180, accent:"#4EC8E8", tagline:"Protect your pride",
       category:"Paint protection film", status:"available",
       image:"assets/img/products/crystal.jpg",
@@ -151,7 +142,7 @@ const DATA = {
       warranty:{ ph:false, text:"3 years warranty." }
     },
     {
-      slug:"silver", name:"Silver", series:"Silver Series", tier:2,
+      slug:"silver", metaTitle:"Silver Series PPF — 190 Micron, 5 Year Warranty | Eagle PPF", metaDesc:"Eagle PPF Silver: 190 micron 100% TPU paint protection film with a 5 year warranty.", name:"Silver", series:"Silver Series", tier:2,
       micron:190, accent:"#C6CBD2", tagline:"Protect your pride",
       category:"Paint protection film", status:"available",
       image:"assets/img/products/silver.jpg",
@@ -169,7 +160,7 @@ const DATA = {
       warranty:{ ph:false, text:"5 years warranty." }
     },
     {
-      slug:"gold", name:"Gold", series:"Gold Series", tier:3,
+      slug:"gold", metaTitle:"Gold Series PPF — 200 Micron, 5 Year Warranty | Eagle PPF", metaDesc:"Eagle PPF Gold: 200 micron 100% TPU paint protection film with a 5 year warranty.", name:"Gold", series:"Gold Series", tier:3,
       micron:200, accent:"#D4A73C", tagline:"Protect your pride",
       category:"Paint protection film", status:"available",
       image:"assets/img/products/gold.jpg",
@@ -187,7 +178,7 @@ const DATA = {
       warranty:{ ph:false, text:"5 years warranty." }
     },
     {
-      slug:"diamond", name:"Diamond", series:"Diamond Series", tier:4,
+      slug:"diamond", metaTitle:"Diamond Series PPF — 210 Micron, 8 Year Warranty | Eagle PPF", metaDesc:"Eagle PPF Diamond: premium 210 micron 100% TPU paint protection film with an 8 year warranty.", name:"Diamond", series:"Diamond Series", tier:4,
       micron:210, accent:"#7FB7F0", tagline:"Protect your pride",
       category:"Paint protection film", status:"available",
       image:"assets/img/products/diamond.jpg",
@@ -205,7 +196,7 @@ const DATA = {
       warranty:{ ph:false, text:"8 years warranty." }
     },
     {
-      slug:"platinum", name:"Platinum", series:"Platinum Series", tier:5,
+      slug:"platinum", metaTitle:"Platinum Series PPF — 220 Micron, Lifetime Warranty | Eagle PPF", metaDesc:"Eagle PPF Platinum: 220 micron 100% TPU paint protection film with a lifetime warranty.", name:"Platinum", series:"Platinum Series", tier:5,
       micron:220, accent:"#E3E7EC", tagline:"The ultimate shield",
       category:"Paint protection film", status:"available",
       image:"assets/img/products/platinum.jpg",
@@ -555,7 +546,7 @@ const ASSETS = {
   // CTA band ("Tell us about the car") ka background: assets/img/cta-band-bg.jpg (style.css me)
 };
 
-/* Clean URLs: make asset paths root-relative so they work on /products/crystal etc. */
+/* Clean URLs: make asset paths root-relative so they work on /paint-protection-film/crystal etc. */
 (function abs(o){
   for(const k in o){
     const v = o[k];

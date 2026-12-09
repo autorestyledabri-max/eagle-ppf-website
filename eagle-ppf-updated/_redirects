@@ -1,0 +1,2 @@
+/products      /paint-protection-film        301
+/products/*    /paint-protection-film/:splat 301

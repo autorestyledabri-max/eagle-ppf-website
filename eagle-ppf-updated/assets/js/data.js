@@ -357,6 +357,132 @@ const DATA = {
     }
   },
 
+  /* ---- /precut page ka extra content (Word file se). Yahan text badlo. ---- */
+  precutPage: {
+    "h1": "Interior PPF — Premium Precut Interior Protection Film for Cars",
+    "intro": "The interior of your car should be protected just as well as the exterior. Daily use, dust, fingerprints, keys and routine cleaning can cause scratches and damage on highly sensitive interior surfaces. Touchscreens, glossy finishes, dashboard components and piano-black panels are especially exposed to regular wear.",
+    "protect": {
+      "title": "Protect Your Car’s Interior with Premium Interior PPF",
+      "paras": [
+        "Eagle is the best precut PPF brand in India, offering premium materials, advanced film technology and vehicle-specific cutting patterns. Our interior films are made to offer reliable protection with a smooth, clear and clean finish.",
+        "Whether you drive a Hyundai, Toyota, Mahindra, BMW, Mercedes-Benz or any high-end automobile, Eagle PPF keeps the interior of your vehicle looking clean, neat, new and well-maintained."
+      ]
+    },
+    "why": {
+      "title": "Why Choose Eagle PPF Interior PPF?",
+      "lead": [
+        "Eagle is a leading Indian brand in the auto PPF industry that specialises in premium precut PPF solutions for modern luxury cars. We offer high-quality interior protection by using modern TPU film technology with carefully cut patterns.",
+        "Eagle PPF is unique for the following reasons:"
+      ],
+      "items": [
+        {
+          "title": "Premium Quality TPU Material",
+          "text": "Eagle Interior Precut Films are made from premium 190-micron TPU. Because of its flexibility, clarity and durability, TPU (thermoplastic polyurethane) is a good choice for protecting sensitive interior car surfaces."
+        },
+        {
+          "title": "Instant Self-Healing Technology",
+          "text": "Our cutting-edge interior films feature instant self-healing technology. The top layer is designed to remove light surface scratches quickly, helping to maintain a smoother and cleaner appearance."
+        },
+        {
+          "title": "High Clarity and Transparency",
+          "text": "A high-quality interior protection film protects your luxury car without affecting its original look. Because of Eagle interior films’ excellent clarity and transparency, the original colour, texture and finish of your interior panels remain visible."
+        },
+        {
+          "title": "Precision-Cut Precut Film",
+          "text": "Our precut film patterns are made to fit the size and shape of specific car interior panels. Precut patterns reduce the need for manual cutting during installation and help achieve perfect coverage."
+        },
+        {
+          "title": "Protection for Premium Interior Surfaces",
+          "text": "Interior PPF helps to shield soft and frequently handled surfaces from normal wear, fingerprints, minor marks and scratches."
+        },
+        {
+          "title": "World-Class Quality from an Indian Brand",
+          "text": "Eagle is proud to be an Indian auto film brand offering high-quality interior protection films. A focus on high-quality TPU materials, advanced technology and exact cutting makes Eagle a reliable choice for car detailers and car professionals."
+        }
+      ]
+    },
+    "protects": {
+      "title": "What Does Interior PPF Protect?",
+      "lead": [
+        "The glossy finishes and touchscreen interiors of modern automobiles are easily damaged by regular use.",
+        "Eagle PPF Interior Films have been developed for specific interior surfaces, such as:"
+      ],
+      "items": [
+        {
+          "title": "Infotainment Screens",
+          "text": "Helps protect touchscreen surfaces from common stains and scratches."
+        },
+        {
+          "title": "Digital Instrument Clusters",
+          "text": "Gives sensitive display surfaces a layer of protection."
+        },
+        {
+          "title": "Piano Black Interior Panels",
+          "text": "Helps maintain the glossy appearance of scratch-sensitive surfaces."
+        },
+        {
+          "title": "Centre Console",
+          "text": "Protects the areas around the controls and gear selector that are regularly touched."
+        },
+        {
+          "title": "Dashboard Trims",
+          "text": "Helps maintain the original finish of some dashboard surfaces."
+        },
+        {
+          "title": "Door Interior Trims",
+          "text": "Helps maintain the stylish, shiny look of door panels."
+        }
+      ],
+      "closing": "With the right interior PPF product, you can maintain the original appearance of your car’s interior for a longer period of time."
+    },
+    "preferred": {
+      "title": "Why Eagle PPF Is a Preferred Choice for Interior Films",
+      "lead": [
+        "A premium finish and long-lasting protection depend on choosing the correct interior film brand.",
+        "Eagle PPF focuses on three important things:"
+      ],
+      "items": [
+        {
+          "title": "Quality",
+          "text": "TPU-based interior protective films of superior quality."
+        },
+        {
+          "title": "Precision",
+          "text": "Precut film patterns developed for specific car types."
+        },
+        {
+          "title": "Performance",
+          "text": "Outstanding film clarity and advanced self-healing property."
+        }
+      ],
+      "closing": [
+        "Our objective is straightforward: by providing superior Indian automobile film solutions, we want to increase the supply of luxury car interior protection.",
+        "Eagle provides interior precut film products made to fulfil professional needs, whether you are an automobile dealer, professional installer, detailing shop or car owner."
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What is Interior PPF?",
+          "a": "Interior PPF is a clear protective film used on specific car interior surfaces, including dashboard trims, centre consoles, piano-black panels and touchscreens. It helps shield these surfaces from normal wear, minor scuffs and scratches."
+        },
+        {
+          "q": "What is Precut PPF?",
+          "a": "Precut PPF is a protective film with patterns made for particular car models and panels. It helps achieve precise coverage and reduces the need for manual cutting during installation."
+        },
+        {
+          "q": "Is Interior PPF good for new cars?",
+          "a": "Yes. Installing interior PPF on a new car keeps the interior looking cleaner and better maintained while protecting sensitive parts from daily damage."
+        },
+        {
+          "q": "Is Eagle Interior PPF suitable for Hyundai cars?",
+          "a": "Eagle provides interior film patterns specifically adapted to certain Hyundai vehicles. To verify availability, contact our team with the model, year and variant of your vehicle."
+        }
+      ]
+    }
+  },
+
   productsIntro: "At Eagle PPF we offer five distinct grades of paint protection film, each engineered to match different needs, budgets and levels of protection. Whether you want essential coverage or the ultimate long-term shield for your vehicle, there is an Eagle PPF grade built for you.",
 
   /* ---- Benefits of paint protection film (category information, safe) --- */

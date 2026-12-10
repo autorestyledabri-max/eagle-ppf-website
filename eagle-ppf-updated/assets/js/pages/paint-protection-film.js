@@ -28,6 +28,10 @@ function ppfStyles(){
   .ppf-hero__copy .lead + .lead{margin-top:16px}
   .ppf-cols{column-count:2;column-gap:56px}
   .ppf-cols p{margin:0 0 16px;break-inside:avoid-column}
+  .ppf-split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.85fr);gap:56px;align-items:center}
+  .ppf-split__text p{margin:0 0 16px}
+  .ppf-split__fig{margin:0}
+  .ppf-split__fig img{width:100%;height:auto;display:block;border:1px solid var(--line);border-top:2px solid var(--red)}
   .ppf-grid{display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
   .ppf-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ppf-card{border:1px solid var(--line);border-top:2px solid var(--red);background:var(--panel);display:flex;flex-direction:column}
@@ -46,6 +50,7 @@ function ppfStyles(){
     .ppf-hero::before{background:linear-gradient(180deg,rgba(5,5,6,.66),rgba(5,5,6,.9))}
     .ppf-hero__copy{max-width:none}
     .ppf-cols{column-count:1}
+    .ppf-split{grid-template-columns:1fr;gap:30px}
   }
   @media (max-width:640px){.ppf-grid,.ppf-grid--2{grid-template-columns:1fr}}
   </style>`;
@@ -125,7 +130,12 @@ function ppfInfoSections(){
   <section class="section ppf-x">
     <div class="wrap">
       <div class="sec-head"><p class="meta">The basics</p><h2 class="h2">${esc(c.whatIs.title)}</h2></div>
-      <div class="ppf-cols body-copy">${c.whatIs.paras.map(x=>`<p>${esc(x)}</p>`).join("")}</div>
+      <div class="ppf-split">
+        <div class="ppf-split__text body-copy">${c.whatIs.paras.map(x=>`<p>${esc(x)}</p>`).join("")}</div>
+        <figure class="ppf-split__fig">
+          <img src="${esc(c.whatIs.image)}" alt="${esc(c.whatIs.imageAlt)}" width="895" height="1120" loading="lazy" decoding="async" />
+        </figure>
+      </div>
     </div>
   </section>
 

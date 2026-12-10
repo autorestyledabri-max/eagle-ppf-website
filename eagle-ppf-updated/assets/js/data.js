@@ -224,6 +224,8 @@ const DATA = {
       "Eagle PPF is the best Indian brand in the auto PPF industry since 2014. We are globally known for providing the best TPU & PCU PPF. We are a trusted TPU film and PCU film supplier, and we also do professional installation. Whether you are a car owner, detailing studio or dealer, Eagle offers quality film at an affordable price."
     ],
     "whatIs": {
+      "image": "/assets/img/ppf-what-is.jpg",
+      "imageAlt": "Eagle PPF installer applying paint protection film on the front fender of a red car",
       "title": "What Is Paint Protection Film?",
       "paras": [
         "Paint protection film is a thin, clear and flexible film. It is also known as car PPF film, PPF film or car paint film. It is applied on the car body to protect the original paint.",

@@ -16,7 +16,8 @@ function ppfStyles(){
   return `<style>
   .ppf-x .sec-head, .ppf-x .sec-head > *, .ppf-x .h1, .ppf-x .h2, .ppf-x .lead, .ppf-x .body-copy{max-width:none !important}
   .ppf-x .sec-head{width:100%}
-  .ppf-x p:not(.meta):not(.hero__label){text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+  .ppf-x p:not(.meta):not(.hero__label), .ppf-x .body-copy, .ppf-x .lead, .ppf-card__body p, .ppf-faq details p{
+    text-align:justify !important;text-align-last:auto !important;text-justify:inter-word;hyphens:auto !important;-webkit-hyphens:auto !important}
   .ppf-hero{position:relative;overflow:hidden;display:flex;align-items:center;min-height:min(84vh,780px);
     background:#050506 url(/assets/img/ppf-hero-bmw.jpg) 72% center/cover no-repeat}
   .ppf-hero::before{content:"";position:absolute;inset:0;

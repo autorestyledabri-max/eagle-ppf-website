@@ -7,8 +7,8 @@
    ========================================================================== */
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/paint-protection-film"] = {
-  title: "PPF Range — Crystal, Silver, Gold, Diamond, Platinum | Eagle PPF",
-  desc:  "Five grades of 100% TPU paint protection film: 180 to 220 microns, with warranties up to lifetime."
+  title: "Best Paint Protection Film For Car | TPU & PCU PPF Film",
+  desc:  "Explore premium TPU & PCU PPF in Matte, Glossy, and Satin Finish with self-healing, non-yellowing, hydrophobic and long-lasting Paint protection Film by Eagle."
 };
 
 /* Is page ka design (CSS) neeche ppfStyles() me hai. Headings full width, paragraphs justified. */

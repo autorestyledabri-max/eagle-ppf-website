@@ -7,8 +7,8 @@
    ========================================================================== */
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/"] = {
-  title: "Best Car Paint Protection Film Supplier In India",
-  desc:  "Eagle PPF is known as a Best PPF supplier In Indian, offers high-quality paint protection films. That’s why Eagle is one of the Best Indian PPF brand."
+  title: "Eagle PPF — Paint Protection Film Supply & Installation | New Delhi",
+  desc:  "Premium paint protection film supply and expert installation under one roof. Five grades from Crystal to Platinum. 11+ years, pan-India service."
 };
 
 function viewHome(){
@@ -28,7 +28,7 @@ function viewHome(){
     <div class="wrap hero__grid hero__stage">
       <div>
         <p class="hero__label"><span class="meta">${esc(DATA.site.tagline)}</span></p>
-        <h1 class="h1 txt-reveal">${esc(c.headline)}<br>${esc(c.headlineAccent).replace(/(\S+)$/,'<em>$1</em>')}</h1>
+        <div class="h1 txt-reveal" role="presentation">${esc(c.headline)}<br>${esc(c.headlineAccent).replace(/(\S+)$/,'<em>$1</em>')}</div>
       </div>
       <div class="hero__aside">
         <span class="build-chip">Since 2015 <b>·</b> Pan India <b>·</b> 11+ years</span>
@@ -50,8 +50,8 @@ function viewHome(){
     <div class="wrap split">
       <div>
         <p class="meta">Who we are</p>
-        <h2 class="h2" style="margin-top:14px">About Eagle PPF</h2>
-        <p class="lead" style="margin-top:18px">${txt(c.intro)}</p>
+        <h1 class="h2" style="margin-top:14px">${esc(c.homeAbout.title)}</h1>
+        <p class="lead" style="margin-top:18px;font-size:1rem;text-align:justify;hyphens:auto">${esc(c.homeAbout.text)}</p>
         <div style="margin-top:30px"><a class="link-arrow" href="/about">${DATA.cta.about}${ICONS.arrow}</a></div>
       </div>
       <div>${media(ASSETS.about,"Eagle PPF studio — paint protection film being installed in front of the Eagle PPF range",null,"1/1")}</div>

@@ -7,8 +7,8 @@
    ========================================================================== */
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/precut"] = {
-  title: "Precut PPF — Interior & Exterior | Eagle PPF",
-  desc:  "Model-specific precut paint protection film for exterior panels and interior trims. Precision cut, perfect fit."
+  title: "Best Interior PPF & Precut PPF Films For Car- Eagle PPF",
+  desc:  "Eagle PPF offers premium Precut PPF & Interior PPF Films to shield car’s interior surfaces by adding a protection layer to maintain your car’s style and finish"
 };
 
 /* Ye file akeli poori hai (kisi aur page file par depend nahi karti).

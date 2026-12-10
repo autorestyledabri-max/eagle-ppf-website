@@ -1,4 +1,8 @@
 User-agent: *
-Allow: /
+Disallow: /about
+Disallow: /contact
+Disallow: /distributor
+Allow: /paint-protection-film
+Allow: /precut
 
 Sitemap: https://eagleppf.in/sitemap.xml

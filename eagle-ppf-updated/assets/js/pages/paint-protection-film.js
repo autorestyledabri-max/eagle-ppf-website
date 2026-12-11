@@ -7,8 +7,8 @@
    ========================================================================== */
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/paint-protection-film"] = {
-  title: "Self Healing Paint Protection Film In India| Best PPF For Car",
-  desc:  "Explore premium TPU & PCU PPF in Matte, Glossy, and Satin Finish with self-healing, non-yellowing, hydrophobic and long-lasting Paint protection Film by Eagle."
+  title: "Self Healing Paint Protection Film In India | Best PPF For Car",
+  desc:  "Explore our Eagle Self Healing Paint Protection Film in Matte, Glossy, and Satin Finish with non-yellowing, hydrophobic and long-lasting Paint protection Film by Eagle."
 };
 
 /* Is page ka design (CSS) neeche ppfStyles() me hai. Headings full width, paragraphs justified. */
@@ -166,8 +166,8 @@ function ppfInfoSections(){
   </section>`;
 }
 
-function ppfFaqSection(){
-  const f = DATA.ppfPage.faq;
+function ppfFaqSection(faq){   // precut page bhi isi ko use karta hai
+  const f = faq || DATA.ppfPage.faq;
   const ld = JSON.stringify({"@context":"https://schema.org","@type":"FAQPage",
     mainEntity: f.items.map(x=>({"@type":"Question", name:x.q, acceptedAnswer:{"@type":"Answer", text:x.a}}))}).replace(/</g,"\\u003c");
   return `

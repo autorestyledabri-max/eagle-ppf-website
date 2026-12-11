@@ -7,7 +7,7 @@
    ========================================================================== */
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/paint-protection-film"] = {
-  title: "Best Paint Protection Film For Car | TPU & PCU PPF Film",
+  title: "Self Healing Paint Protection Film In India| Best PPF For Car",
   desc:  "Explore premium TPU & PCU PPF in Matte, Glossy, and Satin Finish with self-healing, non-yellowing, hydrophobic and long-lasting Paint protection Film by Eagle."
 };
 

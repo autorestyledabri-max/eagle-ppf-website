@@ -9,7 +9,7 @@ window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/ceramic"] = {
   title: "Ceramic & Graphene Coating — Eagle PPF",
   desc:  "Ceramic coating for deep gloss and hydrophobic protection, and graphene coating for superior hardness, heat dissipation and water-spot resistance.",
-  keywords: ""   // yahan keywords likho, comma se alag. Khali = tag nahi banega
+  keywords: "ceramic coating, price of ceramic coating for cars, Ceramic Coating for Cars, Eagle Ceramic Coating, best car ceramic coating, best ceramic coating"   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 
 /* Ye file akeli poori hai. Text: data.js -> DATA.ceramicPage (naya) aur DATA.ceramic / DATA.graphene (purana).

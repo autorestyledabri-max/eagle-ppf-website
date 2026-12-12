@@ -9,7 +9,7 @@ window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/precut"] = {
   title: "Best Interior PPF & Precut PPF Films For Car - Eagle PPF",
   desc:  "Eagle PPF offers premium Precut PPF & Interior PPF Films to shield car’s interior surfaces by adding a protection layer to maintain your car’s style and finish",
-  keywords: ""   // yahan keywords likho, comma se alag. Khali = tag nahi banega
+  keywords: "precut ppf, interior ppf, interior films, interior ppf for car, best Precut film, Best Interior Film, Best Interior PPF"   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 
 /* Ye file akeli poori hai (kisi aur page file par depend nahi karti).

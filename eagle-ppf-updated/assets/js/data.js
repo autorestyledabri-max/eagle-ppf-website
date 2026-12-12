@@ -505,7 +505,7 @@ const DATA = {
       ]
     },
     "why": {
-      "title": "Why Choose Eagle Ceramic Coating for Your Car?",
+      "title": "Choose Eagle Ceramic Coating for Your Car",
       "lead": "Eagle is an Indian auto protection film brand dedicated to providing high quality ceramic coating and paint protection film products. Eagle aims at providing premium car paint protection to car owners all over India with a focus on product quality, finish and customer satisfaction.",
       "items": [
         {

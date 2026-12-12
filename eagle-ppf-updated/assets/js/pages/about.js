@@ -8,7 +8,8 @@
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/about"] = {
   title: "About Eagle PPF — 11+ years in paint protection",
-  desc:  "Established 2015. Film supply and in-house installation, built on quality material, precision application and customer trust."
+  desc:  "Established 2015. Film supply and in-house installation, built on quality material, precision application and customer trust.",
+  keywords: ""   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 
 function viewAbout(){

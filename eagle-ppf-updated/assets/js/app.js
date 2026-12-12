@@ -998,7 +998,7 @@ function openPopup(){
    Series pages: data.js me product ka metaTitle / metaDesc.
    Blog posts: post ka metaTitle / metaDesc (na ho to title / excerpt).
    ========================================================================== */
-function applyMeta(title, desc, path){
+function applyMeta(title, desc, path, kw){
   const url = "https://eagleppf.in" + (path === "/" ? "/" : path);
   const up = (sel, tag, attr, val, content) => {
     let el = document.querySelector(sel);
@@ -1006,6 +1006,10 @@ function applyMeta(title, desc, path){
     el.setAttribute(content, val);
   };
   document.title = title;
+  // meta keywords: sirf tab jab page ke liye likhe hon; warna purana tag hata do
+  const oldKw = document.querySelector('meta[name="keywords"]');
+  if(kw){ up('meta[name="keywords"]', "meta", ["name","keywords"], kw, "content"); }
+  else if(oldKw){ oldKw.remove(); }
   up('meta[name="description"]',        "meta", ["name","description"],         desc,  "content");
   up('meta[property="og:title"]',       "meta", ["property","og:title"],        title, "content");
   up('meta[property="og:description"]', "meta", ["property","og:description"],  desc,  "content");
@@ -1017,7 +1021,7 @@ function applyMeta(title, desc, path){
 function setMeta(path){
   const PMETA = window.PAGE_META || {};
   const m = PMETA[path] || DATA.site.meta[path] || PMETA["/"] || DATA.site.meta["/"];
-  applyMeta(m.title, m.desc, path);
+  applyMeta(m.title, m.desc, path, m.keywords);
 }
 
 let prefillVehicle = "";
@@ -1044,7 +1048,7 @@ function route(){
     html = viewProduct(slug); metaKey = "/paint-protection-film";
     if(p){
       applyMeta(p.metaTitle || ((isPh(p.name)? p.category : p.name) + " — " + DATA.site.name),
-                p.metaDesc  || ("Eagle PPF " + p.category + " — features, specifications, applications and enquiries."), path);
+                p.metaDesc  || ("Eagle PPF " + p.category + " — features, specifications, applications and enquiries."), path, p.metaKeywords);
       metaKey = null;
     }
   }
@@ -1058,7 +1062,7 @@ function route(){
     const p = DATA.blog.posts.find(x=>x.slug===slug);
     html = viewBlogPost(slug); metaKey = "/blog";
     if(p){
-      applyMeta(p.metaTitle || (p.title + " — " + DATA.site.name), p.metaDesc || p.excerpt, path);
+      applyMeta(p.metaTitle || (p.title + " — " + DATA.site.name), p.metaDesc || p.excerpt, path, p.metaKeywords);
       metaKey = null;
     }
   }

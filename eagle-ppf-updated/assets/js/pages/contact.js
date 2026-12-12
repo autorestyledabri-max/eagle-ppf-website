@@ -8,7 +8,8 @@
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/contact"] = {
   title: "Contact Eagle PPF — New Delhi",
-  desc:  "Call or WhatsApp +91 84477 66815. Block B, 76A, Dabri - Palam Rd, Vaishali Colony, Dashrath Puri, New Delhi. Tuesday to Sunday, 10:30 AM to 7:00 PM."
+  desc:  "Call or WhatsApp +91 84477 66815. Block B, 76A, Dabri - Palam Rd, Vaishali Colony, Dashrath Puri, New Delhi. Tuesday to Sunday, 10:30 AM to 7:00 PM.",
+  keywords: ""   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 
 function viewContact(preselect){

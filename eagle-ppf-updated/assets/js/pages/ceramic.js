@@ -8,7 +8,8 @@
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/ceramic"] = {
   title: "Ceramic & Graphene Coating — Eagle PPF",
-  desc:  "Ceramic coating for deep gloss and hydrophobic protection, and graphene coating for superior hardness, heat dissipation and water-spot resistance."
+  desc:  "Ceramic coating for deep gloss and hydrophobic protection, and graphene coating for superior hardness, heat dissipation and water-spot resistance.",
+  keywords: ""   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 
 /* Ye file akeli poori hai. Text: data.js -> DATA.ceramicPage (naya) aur DATA.ceramic / DATA.graphene (purana).
@@ -36,7 +37,12 @@ function viewCeramic(){
   <section class="section ppf-x">
     <div class="wrap">
       <div class="sec-head"><p class="meta">The basics</p><h2 class="h2">${esc(p.whatIs.title)}</h2></div>
-      <div class="body-copy" style="margin-top:6px">${ps(p.whatIs.paras)}</div>
+      <div class="ppf-split">
+        <div class="ppf-split__text body-copy">${ps(p.whatIs.paras)}</div>
+        <figure class="ppf-split__fig">
+          <img src="${esc(p.whatIs.image)}" alt="${esc(p.whatIs.imageAlt)}" width="1000" height="1000" loading="lazy" decoding="async" />
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -197,6 +203,7 @@ function ceramicStyles(){
   .ppf-hero .h1{font-size:clamp(1.9rem,3.9vw,3.4rem);line-height:1.08;margin:0}
   .ppf-hero__copy{max-width:62%;margin-top:26px}
   .ppf-hero__copy .lead + .lead{margin-top:16px}
+  .ppf-x .body-copy > p{margin:0 0 16px}
   .ppf-cols{column-count:2;column-gap:56px}
   .ppf-cols p{margin:0 0 16px;break-inside:avoid-column}
   .ppf-split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.85fr);gap:56px;align-items:center}

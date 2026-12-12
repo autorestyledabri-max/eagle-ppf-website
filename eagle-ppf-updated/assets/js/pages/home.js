@@ -8,7 +8,8 @@
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/"] = {
   title: "Eagle PPF — Paint Protection Film Supply & Installation | New Delhi",
-  desc:  "Premium paint protection film supply and expert installation under one roof. Five grades from Crystal to Platinum. 11+ years, pan-India service."
+  desc:  "Premium paint protection film supply and expert installation under one roof. Five grades from Crystal to Platinum. 11+ years, pan-India service.",
+  keywords: ""   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 
 function viewHome(){

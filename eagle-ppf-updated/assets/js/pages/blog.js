@@ -9,7 +9,8 @@
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/blog"] = {
   title: "Blog — Paint Protection Film Guides | Eagle PPF",
-  desc:  "Guides and answers on paint protection film, ceramic and graphene coating, and car paint care from the Eagle PPF team."
+  desc:  "Guides and answers on paint protection film, ceramic and graphene coating, and car paint care from the Eagle PPF team.",
+  keywords: ""   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 
 const fmtDate = d => new Date(d).toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"});

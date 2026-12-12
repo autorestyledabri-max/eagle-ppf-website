@@ -490,13 +490,15 @@ const DATA = {
 
   /* ---- /ceramic page ka extra content (Word file se). Yahan text badlo. ---- */
   ceramicPage: {
-    "h1": "Best Ceramic Coating for Cars - Eagle Ceramic",
+    "h1": "Best Ceramic Coating for Cars in India — Eagle PPF",
     "intro": [
       "Eagle Ceramic Coating gives your car a premium look by enhancing paint gloss, boosting its water repellency and making everyday car maintenance easier. Eagle, an Indian automotive protection brand, is designed to provide high-quality ceramic coating products to car owners who are invested in the look and long-term care of their car.",
       "Whether you drive a luxury car, SUV, sedan or hatchback, choosing the right ceramic coating for cars can help you maintain your car’s shine and protect its exterior against everyday pollution. Eagle Ceramic Coating is perfect for the car lover who wants a glossy finish, a smoother paint surface and easier cleaning.",
       "Looking for the best car ceramic coating in India? Be sure to look at Eagle’s premium car protection solutions and beautify your car the way it deserves."
     ],
     "whatIs": {
+      "image": "/assets/img/ceramic-coating-for-cars.jpg",
+      "imageAlt": "Eagle Ceramic Coating 30ml bottle held over a red car while a detailer wipes the bonnet",
       "title": "Ceramic Coating for Cars",
       "paras": [
         "Ceramic coating is a liquid protective layer applied to the exterior paint of a car. When properly applied and fully cured, it forms a protective surface that adds gloss, improves water repellency and makes routine cleaning easier.",
@@ -505,7 +507,7 @@ const DATA = {
       ]
     },
     "why": {
-      "title": "Choose Eagle Ceramic Coating for Your Car",
+      "title": "Why Choose Eagle Ceramic Coating for Your Car?",
       "lead": "Eagle is an Indian auto protection film brand dedicated to providing high quality ceramic coating and paint protection film products. Eagle aims at providing premium car paint protection to car owners all over India with a focus on product quality, finish and customer satisfaction.",
       "items": [
         {

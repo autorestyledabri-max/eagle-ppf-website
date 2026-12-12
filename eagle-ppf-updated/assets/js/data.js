@@ -490,7 +490,7 @@ const DATA = {
 
   /* ---- /ceramic page ka extra content (Word file se). Yahan text badlo. ---- */
   ceramicPage: {
-    "h1": "Best Ceramic Coating for Cars in India — Eagle PPF",
+    "h1": "Best Ceramic Coating for Cars - Eagle Ceramic",
     "intro": [
       "Eagle Ceramic Coating gives your car a premium look by enhancing paint gloss, boosting its water repellency and making everyday car maintenance easier. Eagle, an Indian automotive protection brand, is designed to provide high-quality ceramic coating products to car owners who are invested in the look and long-term care of their car.",
       "Whether you drive a luxury car, SUV, sedan or hatchback, choosing the right ceramic coating for cars can help you maintain your car’s shine and protect its exterior against everyday pollution. Eagle Ceramic Coating is perfect for the car lover who wants a glossy finish, a smoother paint surface and easier cleaning.",

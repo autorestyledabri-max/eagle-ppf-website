@@ -488,6 +488,97 @@ const DATA = {
     }
   },
 
+  /* ---- /ceramic page ka extra content (Word file se). Yahan text badlo. ---- */
+  ceramicPage: {
+    "h1": "Best Ceramic Coating for Cars in India — Eagle PPF",
+    "intro": [
+      "Eagle Ceramic Coating gives your car a premium look by enhancing paint gloss, boosting its water repellency and making everyday car maintenance easier. Eagle, an Indian automotive protection brand, is designed to provide high-quality ceramic coating products to car owners who are invested in the look and long-term care of their car.",
+      "Whether you drive a luxury car, SUV, sedan or hatchback, choosing the right ceramic coating for cars can help you maintain your car’s shine and protect its exterior against everyday pollution. Eagle Ceramic Coating is perfect for the car lover who wants a glossy finish, a smoother paint surface and easier cleaning.",
+      "Looking for the best car ceramic coating in India? Be sure to look at Eagle’s premium car protection solutions and beautify your car the way it deserves."
+    ],
+    "whatIs": {
+      "title": "Ceramic Coating for Cars",
+      "paras": [
+        "Ceramic coating is a liquid protective layer applied to the exterior paint of a car. When properly applied and fully cured, it forms a protective surface that adds gloss, improves water repellency and makes routine cleaning easier.",
+        "Car coating solutions like ceramic coating are designed to offer a more durable protective finish than traditional car waxes. Its hydrophobic properties help water bead up and roll off the vehicle’s surface, reducing the amount of water and dirt that sticks to the paint.",
+        "A best ceramic coating for cars can protect your car’s paint from environmental contaminants, water spots and everyday surface contamination."
+      ]
+    },
+    "why": {
+      "title": "Why Choose Eagle Ceramic Coating for Your Car?",
+      "lead": "Eagle is an Indian auto protection film brand dedicated to providing high quality ceramic coating and paint protection film products. Eagle aims at providing premium car paint protection to car owners all over India with a focus on product quality, finish and customer satisfaction.",
+      "items": [
+        {
+          "title": "Exceptional Gloss and Shine",
+          "text": "Eagle ceramic coating for cars will give your car a rich and glossy appearance. It increases the natural depth of your exterior paint and gives a premium finish."
+        },
+        {
+          "title": "Advanced Hydrophobic Protection",
+          "text": "Eagle Ceramic Coating is hydrophobic, causing water to bead up and roll off the painted surface. This makes it easier to wash and helps prevent build up of water and dirt."
+        },
+        {
+          "title": "Protection Against Environmental Contaminants",
+          "text": "Your car’s exterior is exposed to dust, road grime, bird droppings, tree sap and other environmental pollutants every day. Ceramic coating adds a protective layer that makes many contaminants easier to remove during routine cleaning."
+        },
+        {
+          "title": "Easier Car Maintenance",
+          "text": "Smoother coated surface for easier cleaning and routine maintenance. A properly maintained ceramic-coated surface generally removes dirt and contaminants more easily."
+        },
+        {
+          "title": "Premium Car Appearance",
+          "text": "Car ceramic coating improves the appearance of your vehicle, whether it’s a luxury sedan, sports car or everyday SUV. It adds depth, clarity and a high-gloss finish."
+        }
+      ]
+    },
+    "factors": {
+      "title": "Factors That Affect Car Coating Price",
+      "items": [
+        {
+          "title": "Car Size and Model",
+          "text": "Car coating price depends on the surface area of the vehicle. Hatchbacks, sedans, SUVs and luxury cars may need different coatings."
+        },
+        {
+          "title": "Paint Condition",
+          "text": "Before the coating process, a car with visible swirl marks, scratches or rust may need to be corrected. This can impact the total cost of ceramic coating for car owners."
+        },
+        {
+          "title": "Ceramic Coating Quality",
+          "text": "The quality and formula of the ceramic coating product can affect its performance, durability and the overall cost of ceramic coating."
+        },
+        {
+          "title": "Surface Preparation",
+          "text": "Proper washing, cleaning and paint preparation are important to a good ceramic coating finish. Professional preparation can influence the total price of ceramic coating for cars."
+        },
+        {
+          "title": "Professional Application",
+          "text": "The final price of the ceramic coating for your car is influenced by the installer’s experience and the process of application."
+        }
+      ],
+      "closing": "Contact Eagle PPF with the make and model of your car for the best ceramic coating price for your car. Our team can help you understand the coating options available to you and help find a solution that works for you."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions About Ceramic Coating",
+      "items": [
+        {
+          "q": "What is the ceramic coating price for a car in India?",
+          "a": "The price of a ceramic coating depends on the size of your vehicle, the condition of the paint, the quality of the coating and the application process. Please contact Eagle PPF for a quote on your vehicle and requirements."
+        },
+        {
+          "q": "Can ceramic coating protect a car from scratches?",
+          "a": "A ceramic coating will provide a level of defense from minor surface marks but does not defend against deep scratches, stone chips or physical impacts. If you want more physical protection then PPF is the better choice."
+        },
+        {
+          "q": "What is the difference between PPF coating price and ceramic coating price?",
+          "a": "PPF coating price usually includes the cost of TPU film, vehicle coverage and installation. The price of ceramic coating depends on the coating product, paint preparation and application."
+        },
+        {
+          "q": "Should I choose ceramic coating or PPF for my car?",
+          "a": "Ceramic coating is your best option for gloss enhancement, water resistance and ease of cleaning. PPF will offer you more protection from road debris, scratches and stone chips."
+        }
+      ]
+    }
+  },
+
   productsIntro: "At Eagle PPF we offer five distinct grades of paint protection film, each engineered to match different needs, budgets and levels of protection. Whether you want essential coverage or the ultimate long-term shield for your vehicle, there is an Eagle PPF grade built for you.",
 
   /* ---- Benefits of paint protection film (category information, safe) --- */

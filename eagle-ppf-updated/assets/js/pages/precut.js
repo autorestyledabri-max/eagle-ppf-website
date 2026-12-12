@@ -7,6 +7,7 @@
    ========================================================================== */
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/precut"] = {
+   keywords: "precut ppf, interior ppf, interior films"
   title: "Best Interior PPF & Precut PPF Films For Car - Eagle PPF",
   desc:  "Eagle PPF offers premium Precut PPF & Interior PPF Films to shield car’s interior surfaces by adding a protection layer to maintain your car’s style and finish"
 };

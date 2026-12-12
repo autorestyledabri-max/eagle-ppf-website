@@ -9,7 +9,7 @@ window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/paint-protection-film"] = {
   title: "Self Healing Paint Protection Film In India | Best PPF For Car",
   desc:  "Explore our Eagle Self Healing Paint Protection Film in Matte, Glossy, and Satin Finish with non-yellowing, hydrophobic and long-lasting Paint protection Film by Eagle.",
-  keywords: ""   // yahan keywords likho, comma se alag. Khali = tag nahi banega
+  keywords: "paint protection film, car paint protection film, car PPF film, ppf coating, gloss ppf, matte ppf, satin ppf, tpu ppf, pcu film"   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 
 /* Is page ka design (CSS) neeche ppfStyles() me hai. Headings full width, paragraphs justified. */

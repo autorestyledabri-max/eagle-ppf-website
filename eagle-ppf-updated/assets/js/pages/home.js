@@ -7,8 +7,8 @@
    ========================================================================== */
 window.PAGE_META = window.PAGE_META || {};
 PAGE_META["/"] = {
-  title: "Eagle PPF — Paint Protection Film Supply & Installation | New Delhi",
-  desc:  "Premium paint protection film supply and expert installation under one roof. Five grades from Crystal to Platinum. 11+ years, pan-India service.",
+  title: "Best PPF Brand & PPF Supplier in India - Eagle PPF",
+  desc:  "Eagle PPF is known as a Best PPF supplier In India, offers high-quality paint protection films, that’s why Eagle is one of the Best Indian PPF brand...",
   keywords: "ppf manufacturer, ppf supplier, best ppf brand, best ppf for cars"   // yahan keywords likho, comma se alag. Khali = tag nahi banega
 };
 

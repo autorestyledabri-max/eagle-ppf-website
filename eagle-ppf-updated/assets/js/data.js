@@ -545,7 +545,7 @@ const DATA = {
         },
         {
           "title": "Ceramic Coating Quality",
-          "text": "The quality and formula of the ceramic coating product can affect its performance, durability and the overall cost of ceramic coating."
+          "text": "The quality and formula of the ceramic coating product can affect its performance, durability and the overall price of ceramic coating."
         },
         {
           "title": "Surface Preparation",

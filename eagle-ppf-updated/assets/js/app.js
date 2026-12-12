@@ -1148,7 +1148,7 @@ renderChrome();
 route();
 initPopup();
 
-/* Structured data — ready for real values, kept honest until then. */
+/* Structured data — sirf LocalBusiness (AutoBodyShop). Product markup jaanboojh kar nahi hai (upar NOTE dekho). */
 const ld = document.createElement("script");
 ld.type = "application/ld+json";
 ld.textContent = JSON.stringify({
@@ -1168,7 +1168,10 @@ ld.textContent = JSON.stringify({
             addressLocality:"New Delhi", addressRegion:"Delhi", postalCode:"110045", addressCountry:"IN" },
   openingHoursSpecification:[{ "@type":"OpeningHoursSpecification",
     dayOfWeek:["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-    opens:"10:30", closes:"19:00" }],
-  makesOffer: DATA.products.map(p=>({ "@type":"Offer", itemOffered:{ "@type":"Product", name:"Eagle PPF "+p.name } }))
+    opens:"10:30", closes:"19:00" }]
+  /* NOTE: yahan pehle "makesOffer" -> "Product" tha. Google Product snippets ke liye Product ke saath
+     "offers" (price) ya "review" / "aggregateRating" zaroori hai, warna "invalid items" error aata hai.
+     Hamare paas confirmed price / reviews nahi hain, isliye Product markup hataya gaya hai.
+     Product markup tabhi wapas lagao jab asli price ya reviews ho. */
 });
 document.head.appendChild(ld);

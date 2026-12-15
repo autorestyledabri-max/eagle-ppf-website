@@ -57,6 +57,9 @@ function postInline(s){
 function postStyles(){
   return `<style>
   .post-x .h1,.post-x .h2,.post-x .h3,.post-x p,.post-x li{max-width:none !important}
+  .post-x .post-col{max-width:860px;margin:0 auto;width:100%}
+  .post-x .h1,.post-x .h2,.post-x .h3,.post-x .post-crumb,.post-x .post-date{text-align:center}
+  .post-x .btn-row{justify-content:center}
   .post-x .h2{margin:58px 0 18px}.post-x .h3{margin:36px 0 14px}
   .post-x p.body-copy,.post-x li.body-copy{text-align:justify !important;text-align-last:auto !important;text-justify:inter-word;hyphens:auto !important;-webkit-hyphens:auto !important}
   .post-x p.body-copy{margin:0 0 16px}
@@ -116,9 +119,10 @@ function viewBlogPost(slug){
   ${postStyles()}
   <section class="section section--tight post-x">
     <div class="wrap">
-      <p class="meta" style="margin-bottom:26px"><a href="/blog" style="color:var(--faint);border:0">Blog</a> / ${esc(p.category)}</p>
+     <div class="post-col">
+      <p class="meta post-crumb" style="margin-bottom:26px"><a href="/blog" style="color:var(--faint);border:0">Blog</a> / ${esc(p.category)}</p>
       <h1 class="h1" style="font-size:clamp(2rem,4.2vw,3.2rem);max-width:none">${esc(p.title)}</h1>
-      <p class="note" style="margin-top:14px">${esc(fmtDate(p.date))}</p>
+      <p class="note post-date" style="margin-top:14px">${esc(fmtDate(p.date))}</p>
       <div style="margin-top:30px">
         ${postBlocks(p.body)}
       </div>
@@ -127,6 +131,7 @@ function viewBlogPost(slug){
         <a class="btn btn--ghost" href="/blog" style="border-bottom:0">All articles</a>
       </div>
       ${postSchema(p)}
+     </div>
     </div>
   </section>`;
 }

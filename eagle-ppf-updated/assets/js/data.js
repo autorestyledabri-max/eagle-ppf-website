@@ -1135,7 +1135,7 @@ const DATA = {
               ],
               [
                 "Partial front PPF",
-                "₹25,000"
+                "₹20,000 – ₹25,000"
               ],
               [
                 "Full-body PPF, hatchback",

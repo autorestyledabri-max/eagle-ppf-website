@@ -236,7 +236,7 @@ const DATA = {
         "Paint protection film is a thin, clear and flexible film. It is also known as car PPF film, PPF film or car paint film. It is applied on the car body to protect the original paint.",
         "It forms a protective layer between your car’s original paint and the outside elements. A good quality paint protection film may help to minimise the effect of stone chips, light scratches, road debris and environmental pollutants.",
         "There are various types of modern car paint protection film. They include TPU paint protection film, other specialised PPF films, gloss PPF, matte paint protection film and satin PPF.",
-        "In contrast to traditional car paint protection systems, PPF offers a physical barrier of film over the painted surfaces of the vehicle.",
+        "In contrast to traditional car paint protection systems, Best PPF offers a physical barrier of film over the painted surfaces of the vehicle.",
         "Eagle focuses on TPU and PCU PPF films that are used in paint protection applications."
       ]
     },
@@ -275,7 +275,7 @@ const DATA = {
           "paras": [
             "Gloss PPF is perfect for those who want to keep their vehicle looking shiny.",
             "Gloss paint protection film offers a smooth, shiny finish and protects the original paint.",
-            "It is a popular choice for luxury and premium cars and for customers who like a showroom shine."
+            "It is a Best PPF for car that's why choosed for luxury and premium cars and for customers who like a showroom shine."
           ]
         },
         {
